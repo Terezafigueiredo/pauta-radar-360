@@ -1,0 +1,246 @@
+[
+  {
+    "eval_id": "e05",
+    "texto": "essa linha de cinco atrás não tá funcionando",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "opiniao",
+        "obtido": "reclamacao"
+      }
+    },
+    "subtema_modelo": "linha de cinco atrás não funcionando"
+  },
+  {
+    "eval_id": "e08",
+    "texto": "a camisa retrô da Aurora vai ser vendida?",
+    "ambiguo": true,
+    "divergencias": {
+      "intencao": {
+        "esperado": "interesse_comercial",
+        "obtido": "duvida"
+      }
+    },
+    "subtema_modelo": "camisa retrô da Aurora vai ser vendida"
+  },
+  {
+    "eval_id": "e10",
+    "texto": "AURORAAAA CAMPEÃ",
+    "ambiguo": false,
+    "divergencias": {
+      "tema": {
+        "esperado": "outro",
+        "obtido": "tatica_escalacao"
+      }
+    },
+    "subtema_modelo": "AURORAAAA CAMPEÃ"
+  },
+  {
+    "eval_id": "e11",
+    "texto": "bora Boreal, falta pouco!!",
+    "ambiguo": false,
+    "divergencias": {
+      "tema": {
+        "esperado": "outro",
+        "obtido": "tatica_escalacao"
+      },
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e12",
+    "texto": "chat tá parado hoje",
+    "ambiguo": false,
+    "divergencias": {
+      "tema": {
+        "esperado": "outro",
+        "obtido": "transmissao"
+      },
+      "intencao": {
+        "esperado": "outro",
+        "obtido": "reclamacao"
+      },
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e13",
+    "texto": "alguém de Recife por aqui?",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "outro",
+        "obtido": "duvida"
+      },
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e14",
+    "texto": "o áudio do narrador sumiu",
+    "ambiguo": false,
+    "divergencias": {
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e15",
+    "texto": "a imagem tá em 4k? tá lindo",
+    "ambiguo": true,
+    "divergencias": {
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e16",
+    "texto": "nunca vi um VAR tão eficiente, só demorou meia hora",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "reclamacao",
+        "obtido": "opiniao"
+      },
+      "ironia": {
+        "esperado": "1",
+        "obtido": "0"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e17",
+    "texto": "grande atuação da defesa, tomou só quatro",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "reclamacao",
+        "obtido": "opiniao"
+      },
+      "ironia": {
+        "esperado": "1",
+        "obtido": "0"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e24",
+    "texto": "quero continuar vendo essas jogadoras depois da copa, alguém indica onde?",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "duvida",
+        "obtido": "pedido_conteudo"
+      }
+    },
+    "subtema_modelo": "onde acompanhar jogadoras"
+  },
+  {
+    "eval_id": "e25",
+    "texto": "vocês deviam transmitir a liga feminina também, eu assistiria toda semana",
+    "ambiguo": false,
+    "divergencias": {
+      "tema": {
+        "esperado": "competicoes_pos_copa",
+        "obtido": "transmissao"
+      }
+    },
+    "subtema_modelo": "transmissão liga feminina"
+  },
+  {
+    "eval_id": "e31",
+    "texto": "trocaram a volante e o time sumiu do jogo",
+    "ambiguo": true,
+    "divergencias": {
+      "intencao": {
+        "esperado": "opiniao",
+        "obtido": "reclamacao"
+      }
+    },
+    "subtema_modelo": "substituicao e desempenho"
+  },
+  {
+    "eval_id": "e32",
+    "texto": "defesaça!!!",
+    "ambiguo": true,
+    "divergencias": {
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e33",
+    "texto": "que pênalti mal batido",
+    "ambiguo": false,
+    "divergencias": {
+      "tema": {
+        "esperado": "lance_jogo",
+        "obtido": "arbitragem_regras"
+      },
+      "intencao": {
+        "esperado": "opiniao",
+        "obtido": "reclamacao"
+      }
+    },
+    "subtema_modelo": "pênalti"
+  },
+  {
+    "eval_id": "e34",
+    "texto": "a narração de hoje tá muito boa, parabéns",
+    "ambiguo": false,
+    "divergencias": {
+      "relevante": {
+        "esperado": "0",
+        "obtido": "1"
+      }
+    },
+    "subtema_modelo": "narração"
+  },
+  {
+    "eval_id": "e35",
+    "texto": "manda mensagem no [TELEFONE] que eu vendo camisa",
+    "ambiguo": true,
+    "divergencias": {
+      "tema": {
+        "esperado": "outro",
+        "obtido": "produtos_patrocinio"
+      }
+    },
+    "subtema_modelo": ""
+  },
+  {
+    "eval_id": "e38",
+    "texto": "essa marcação por zona tá deixando muito espaço",
+    "ambiguo": false,
+    "divergencias": {
+      "intencao": {
+        "esperado": "opiniao",
+        "obtido": "reclamacao"
+      }
+    },
+    "subtema_modelo": "marcação"
+  }
+]

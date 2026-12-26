@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# --- Ambientes virtuais ---
+.venv/
+/venv/
+/env/
+
+# --- Segredos e credenciais (NUNCA versionar) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# --- Banco de dados local (regenerável via scripts) ---
+*.db
+!data/demo/radar_demo.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# --- Logs e saídas brutas ---
+logs/
+*.log
+evidence/raw/
+
+# --- Modelos locais / arquivos pesados ---
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# --- Node ---
+node_modules/
+
+# --- IDE / SO ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Ferramentas locais ---
+.claude/
+CLAUDE.md

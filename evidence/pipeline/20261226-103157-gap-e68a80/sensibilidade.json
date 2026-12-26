@@ -1,0 +1,1344 @@
+{
+  "60": {
+    "ranking_base": [
+      "produtos_patrocinio",
+      "competicoes_pos_copa",
+      "atleta_perfil",
+      "lance_jogo",
+      "arbitragem_regras",
+      "tatica_escalacao"
+    ],
+    "variacoes": [
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.15,
+          "crescimento": 0.283,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.867,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.2,
+          "crescimento": 0.267,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.3,
+          "crescimento": 0.233,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.35,
+          "crescimento": 0.217,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.283,
+          "crescimento": 0.15,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.267,
+          "crescimento": 0.2,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.233,
+          "crescimento": 0.3,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.867,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.217,
+          "crescimento": 0.35,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.867,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.281,
+          "crescimento": 0.281,
+          "intencao": 0.1,
+          "lacuna": 0.337
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.266,
+          "crescimento": 0.266,
+          "intencao": 0.15,
+          "lacuna": 0.319
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.234,
+          "crescimento": 0.234,
+          "intencao": 0.25,
+          "lacuna": 0.281
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.219,
+          "crescimento": 0.219,
+          "intencao": 0.3,
+          "lacuna": 0.262
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.867,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.286,
+          "crescimento": 0.286,
+          "intencao": 0.229,
+          "lacuna": 0.2
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.867,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.268,
+          "crescimento": 0.268,
+          "intencao": 0.214,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.232,
+          "crescimento": 0.232,
+          "intencao": 0.186,
+          "lacuna": 0.35
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.214,
+          "crescimento": 0.214,
+          "intencao": 0.171,
+          "lacuna": 0.4
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      }
+    ],
+    "resumo": {
+      "n_variacoes": 16,
+      "top1_estavel_pct": 100.0,
+      "top3_estavel_pct": 100.0,
+      "kendall_tau_min": 0.867,
+      "kendall_tau_medio": 0.958
+    },
+    "alternativas": {
+      "somente_popularidade": {
+        "pesos": {
+          "demanda": 1.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "lance_jogo",
+          "competicoes_pos_copa",
+          "arbitragem_regras",
+          "atleta_perfil",
+          "tatica_escalacao",
+          "produtos_patrocinio"
+        ],
+        "scores": {
+          "lance_jogo": 100.0,
+          "competicoes_pos_copa": 66.7,
+          "arbitragem_regras": 60.0,
+          "atleta_perfil": 60.0,
+          "tatica_escalacao": 46.7,
+          "produtos_patrocinio": 40.0
+        },
+        "kendall_tau_vs_base": -0.067
+      },
+      "pesos_iguais": {
+        "pesos": {
+          "demanda": 0.25,
+          "crescimento": 0.25,
+          "intencao": 0.25,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "scores": {
+          "produtos_patrocinio": 76.7,
+          "competicoes_pos_copa": 66.7,
+          "atleta_perfil": 66.2,
+          "lance_jogo": 25.0,
+          "arbitragem_regras": 23.3,
+          "tatica_escalacao": 11.7
+        },
+        "kendall_tau_vs_base": 1.0
+      },
+      "sem_lacuna": {
+        "pesos": {
+          "demanda": 0.357,
+          "crescimento": 0.357,
+          "intencao": 0.286,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "scores": {
+          "produtos_patrocinio": 66.7,
+          "atleta_perfil": 58.9,
+          "competicoes_pos_copa": 52.4,
+          "lance_jogo": 35.7,
+          "arbitragem_regras": 30.9,
+          "tatica_escalacao": 16.7
+        },
+        "kendall_tau_vs_base": 0.867
+      }
+    }
+  },
+  "75": {
+    "ranking_base": [
+      "atleta_perfil",
+      "competicoes_pos_copa",
+      "produtos_patrocinio",
+      "historia_modalidade",
+      "lance_jogo",
+      "arbitragem_regras",
+      "tatica_escalacao"
+    ],
+    "variacoes": [
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.15,
+          "crescimento": 0.283,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.2,
+          "crescimento": 0.267,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.3,
+          "crescimento": 0.233,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.35,
+          "crescimento": 0.217,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.283,
+          "crescimento": 0.15,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": false,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.267,
+          "crescimento": 0.2,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.233,
+          "crescimento": 0.3,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.217,
+          "crescimento": 0.35,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.281,
+          "crescimento": 0.281,
+          "intencao": 0.1,
+          "lacuna": 0.337
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.266,
+          "crescimento": 0.266,
+          "intencao": 0.15,
+          "lacuna": 0.319
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.234,
+          "crescimento": 0.234,
+          "intencao": 0.25,
+          "lacuna": 0.281
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.219,
+          "crescimento": 0.219,
+          "intencao": 0.3,
+          "lacuna": 0.262
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.286,
+          "crescimento": 0.286,
+          "intencao": 0.229,
+          "lacuna": 0.2
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.268,
+          "crescimento": 0.268,
+          "intencao": 0.214,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.232,
+          "crescimento": 0.232,
+          "intencao": 0.186,
+          "lacuna": 0.35
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.214,
+          "crescimento": 0.214,
+          "intencao": 0.171,
+          "lacuna": 0.4
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": false,
+        "top3_mesmo_conjunto": true
+      }
+    ],
+    "resumo": {
+      "n_variacoes": 16,
+      "top1_estavel_pct": 87.5,
+      "top3_estavel_pct": 100.0,
+      "kendall_tau_min": 0.905,
+      "kendall_tau_medio": 0.964
+    },
+    "alternativas": {
+      "somente_popularidade": {
+        "pesos": {
+          "demanda": 1.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "lance_jogo",
+          "competicoes_pos_copa",
+          "arbitragem_regras",
+          "atleta_perfil",
+          "tatica_escalacao",
+          "produtos_patrocinio",
+          "historia_modalidade"
+        ],
+        "scores": {
+          "lance_jogo": 100.0,
+          "competicoes_pos_copa": 81.2,
+          "arbitragem_regras": 68.8,
+          "atleta_perfil": 62.5,
+          "tatica_escalacao": 50.0,
+          "produtos_patrocinio": 37.5,
+          "historia_modalidade": 25.0
+        },
+        "kendall_tau_vs_base": 0.048
+      },
+      "pesos_iguais": {
+        "pesos": {
+          "demanda": 0.25,
+          "crescimento": 0.25,
+          "intencao": 0.25,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "lance_jogo",
+          "tatica_escalacao"
+        ],
+        "scores": {
+          "atleta_perfil": 77.3,
+          "competicoes_pos_copa": 72.7,
+          "produtos_patrocinio": 59.4,
+          "historia_modalidade": 46.2,
+          "arbitragem_regras": 26.3,
+          "lance_jogo": 25.0,
+          "tatica_escalacao": 12.5
+        },
+        "kendall_tau_vs_base": 0.905
+      },
+      "sem_lacuna": {
+        "pesos": {
+          "demanda": 0.357,
+          "crescimento": 0.357,
+          "intencao": 0.286,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "atleta_perfil",
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "lance_jogo",
+          "arbitragem_regras",
+          "tatica_escalacao"
+        ],
+        "scores": {
+          "atleta_perfil": 74.7,
+          "competicoes_pos_copa": 61.5,
+          "produtos_patrocinio": 42.0,
+          "historia_modalidade": 37.5,
+          "lance_jogo": 35.7,
+          "arbitragem_regras": 35.0,
+          "tatica_escalacao": 17.9
+        },
+        "kendall_tau_vs_base": 1.0
+      }
+    }
+  },
+  "95": {
+    "ranking_base": [
+      "competicoes_pos_copa",
+      "atleta_perfil",
+      "produtos_patrocinio",
+      "historia_modalidade",
+      "tatica_escalacao",
+      "arbitragem_regras",
+      "lance_jogo"
+    ],
+    "variacoes": [
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.15,
+          "crescimento": 0.283,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.2,
+          "crescimento": 0.267,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.3,
+          "crescimento": 0.233,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "demanda",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.35,
+          "crescimento": 0.217,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.283,
+          "crescimento": 0.15,
+          "intencao": 0.227,
+          "lacuna": 0.34
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "tatica_escalacao",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.267,
+          "crescimento": 0.2,
+          "intencao": 0.213,
+          "lacuna": 0.32
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "tatica_escalacao",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.233,
+          "crescimento": 0.3,
+          "intencao": 0.187,
+          "lacuna": 0.28
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "crescimento",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.217,
+          "crescimento": 0.35,
+          "intencao": 0.173,
+          "lacuna": 0.26
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "historia_modalidade",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.81,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": false
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.281,
+          "crescimento": 0.281,
+          "intencao": 0.1,
+          "lacuna": 0.337
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.266,
+          "crescimento": 0.266,
+          "intencao": 0.15,
+          "lacuna": 0.319
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.234,
+          "crescimento": 0.234,
+          "intencao": 0.25,
+          "lacuna": 0.281
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "intencao",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.219,
+          "crescimento": 0.219,
+          "intencao": 0.3,
+          "lacuna": 0.262
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "tatica_escalacao",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -10,
+        "pesos": {
+          "demanda": 0.286,
+          "crescimento": 0.286,
+          "intencao": 0.229,
+          "lacuna": 0.2
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "historia_modalidade",
+          "produtos_patrocinio",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": false
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": -5,
+        "pesos": {
+          "demanda": 0.268,
+          "crescimento": 0.268,
+          "intencao": 0.214,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 1.0,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 5,
+        "pesos": {
+          "demanda": 0.232,
+          "crescimento": 0.232,
+          "intencao": 0.186,
+          "lacuna": 0.35
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      },
+      {
+        "peso_alterado": "lacuna",
+        "delta_pp": 10,
+        "pesos": {
+          "demanda": 0.214,
+          "crescimento": 0.214,
+          "intencao": 0.171,
+          "lacuna": 0.4
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "produtos_patrocinio",
+          "atleta_perfil",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "kendall_tau": 0.905,
+        "top1_igual": true,
+        "top3_mesmo_conjunto": true
+      }
+    ],
+    "resumo": {
+      "n_variacoes": 16,
+      "top1_estavel_pct": 100.0,
+      "top3_estavel_pct": 87.5,
+      "kendall_tau_min": 0.81,
+      "kendall_tau_medio": 0.941
+    },
+    "alternativas": {
+      "somente_popularidade": {
+        "pesos": {
+          "demanda": 1.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "lance_jogo",
+          "arbitragem_regras",
+          "atleta_perfil",
+          "tatica_escalacao",
+          "historia_modalidade",
+          "produtos_patrocinio"
+        ],
+        "scores": {
+          "competicoes_pos_copa": 100.0,
+          "lance_jogo": 75.0,
+          "arbitragem_regras": 62.5,
+          "atleta_perfil": 54.2,
+          "tatica_escalacao": 50.0,
+          "historia_modalidade": 25.0,
+          "produtos_patrocinio": 25.0
+        },
+        "kendall_tau_vs_base": -0.143
+      },
+      "pesos_iguais": {
+        "pesos": {
+          "demanda": 0.25,
+          "crescimento": 0.25,
+          "intencao": 0.25,
+          "lacuna": 0.25
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "historia_modalidade",
+          "tatica_escalacao",
+          "arbitragem_regras",
+          "lance_jogo"
+        ],
+        "scores": {
+          "competicoes_pos_copa": 98.2,
+          "atleta_perfil": 58.5,
+          "produtos_patrocinio": 56.2,
+          "historia_modalidade": 54.6,
+          "tatica_escalacao": 37.5,
+          "arbitragem_regras": 35.9,
+          "lance_jogo": 18.8
+        },
+        "kendall_tau_vs_base": 1.0
+      },
+      "sem_lacuna": {
+        "pesos": {
+          "demanda": 0.357,
+          "crescimento": 0.357,
+          "intencao": 0.286,
+          "lacuna": 0.0
+        },
+        "ranking": [
+          "competicoes_pos_copa",
+          "tatica_escalacao",
+          "historia_modalidade",
+          "arbitragem_regras",
+          "atleta_perfil",
+          "produtos_patrocinio",
+          "lance_jogo"
+        ],
+        "scores": {
+          "competicoes_pos_copa": 97.9,
+          "tatica_escalacao": 53.6,
+          "historia_modalidade": 49.4,
+          "arbitragem_regras": 49.1,
+          "atleta_perfil": 47.9,
+          "produtos_patrocinio": 37.5,
+          "lance_jogo": 26.8
+        },
+        "kendall_tau_vs_base": 0.333
+      }
+    }
+  }
+}

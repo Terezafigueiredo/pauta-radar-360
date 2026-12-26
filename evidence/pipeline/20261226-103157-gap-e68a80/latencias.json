@@ -1,0 +1,18 @@
+{
+  "classify": {
+    "n": 10,
+    "media_ms": 14815,
+    "mediana_ms": 14974,
+    "p95_ms": 22329,
+    "max_ms": 22329,
+    "min_ms": 7581
+  },
+  "recommend": {
+    "n": 7,
+    "media_ms": 12976,
+    "mediana_ms": 12377,
+    "p95_ms": 15466,
+    "max_ms": 15466,
+    "min_ms": 11303
+  }
+}

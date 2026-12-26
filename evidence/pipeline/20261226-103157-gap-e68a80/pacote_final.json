@@ -1,0 +1,1745 @@
+{
+  "aviso": "DADOS FICTÍCIOS — protótipo Pauta Radar 360. Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.",
+  "execucao_gap": {
+    "id": "20261226-103157-gap-e68a80",
+    "kind": "gap",
+    "provider": "deterministico",
+    "model": "gap-v1",
+    "mode": "real",
+    "prompt_version": "gap-v1",
+    "started_at": "2026-12-26T10:31:57+00:00",
+    "finished_at": "2026-12-26T10:31:57+00:00",
+    "n_inputs": 164,
+    "status": "ok"
+  },
+  "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+  "oportunidades": [
+    {
+      "id": 50,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "competicoes_pos_copa",
+      "rank": 1,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 98.5,
+      "coverage_json": "{\"cobertura\": 0.0, \"soma_pesos\": 0, \"itens\": [], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0161",
+        "cm-0159",
+        "cm-0157",
+        "cm-0150",
+        "cm-0151",
+        "cm-0152",
+        "cm-0139",
+        "cm-0137"
+      ],
+      "recommendation_ai_run_id": 11,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 100.0,
+        "crescimento": 100.0,
+        "intencao": 92.6,
+        "cobertura": 0.0
+      },
+      "contribuicoes": {
+        "demanda": 25.0,
+        "crescimento": 25.0,
+        "intencao": 18.5,
+        "lacuna": 30.0
+      },
+      "brutos": {
+        "mencoes": 27,
+        "autores": 24,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 25,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 12,
+          "anterior": 5,
+          "absoluto": 7,
+          "relativo": 1.4,
+          "suavizado": 1.0,
+          "status": "ok",
+          "fator": 100.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "campeonato seguir depois",
+        "como acompanhar",
+        "live sobre ligas femininas",
+        "onde assistir",
+        "onde assistir campeonato nacional feminino",
+        "onde assistir jogos lis maré",
+        "onde assistir liga tainá brisa",
+        "onde ver clube",
+        "onde ver tabela campeonatos femininos",
+        "programa explicativo campeonato feminino",
+        "transmissão liga feminina"
+      ],
+      "coverage": {
+        "cobertura": 0.0,
+        "soma_pesos": 0,
+        "itens": [],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "competicoes_pos_copa",
+        "resumo": "A oportunidade está relacionada a demanda por informações sobre competições femininas após a Copa do Mundo, com forte interesse em localizar transmissões e entender o funcionamento dos campeonatos. A cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial.",
+        "evidencias_ids": [
+          "cm-0137",
+          "cm-0139",
+          "cm-0151",
+          "cm-0150",
+          "cm-0152",
+          "cm-0157",
+          "cm-0159",
+          "cm-0161"
+        ],
+        "justificativa": "A oportunidade apresenta alta demanda (100) e crescimento (100), com intenção de 92,6, indicando forte interesse em conteúdo sobre competições femininas. As perguntas repetem-se sobre onde assistir, como acompanhar e explicações sobre o campeonato, sugerindo potencial para conteúdo informativo e orientação. A cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial para confirmar a disponibilidade real do conteúdo.",
+        "proposta_editorial": "Recomenda-se revisão humana para validar a necessidade de conteúdo informativo sobre competições femininas, incluindo tabelas, transmissões e explicações sobre o funcionamento dos campeonatos. A ausência de cobertura no catálogo fictício exige verificação com a equipe editorial.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "Priorizar a criação de conteúdo orientativo e informativo sobre competições femininas, com foco em respostas diretas às dúvidas identificadas, como localização de transmissões e explicações sobre o funcionamento dos campeonatos.",
+        "limitacoes": [
+          "Cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial.",
+          "Não há evidências de interesse comercial direto.",
+          "As perguntas são repetitivas, mas não indicam uma demanda única ou específica.",
+          "A intenção de 92,6 indica forte interesse, mas não garante engajamento comprovado.",
+          "Não há dados sobre audiência ou engajamento concretos."
+        ],
+        "verificar": [
+          "Disponibilidade do conteúdo nos acervos reais, já que a cobertura no catálogo fictício é zero.",
+          "Existência de demanda real por conteúdo informativo sobre competições femininas.",
+          "Possibilidade de criar conteúdo orientativo e explicativo sobre o funcionamento dos campeonatos."
+        ],
+        "proxima_acao": "Revisar com a equipe editorial para confirmar a disponibilidade do conteúdo e validar a necessidade de criar conteúdo informativo sobre competições femininas."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0137",
+          "minute": 82,
+          "texto": "tem algum lugar que mostra a tabela dos campeonatos femininos?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "onde ver tabela campeonatos femininos",
+          "intencao": "duvida",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0139",
+          "minute": 83,
+          "texto": "a lis maré joga no real maresia? os jogos de lá passam onde?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "onde assistir jogos lis maré",
+          "intencao": "duvida",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0151",
+          "minute": 89,
+          "texto": "fiquei viciada no futebol feminino, qual campeonato vale a pena seguir depois?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "campeonato seguir depois",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 7,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0150",
+          "minute": 89,
+          "texto": "alguém sabe se o campeonato nacional feminino passa em algum canal?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "onde assistir campeonato nacional feminino",
+          "intencao": "duvida",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0152",
+          "minute": 89,
+          "texto": "queria acompanhar o clube da Rute Solano, onde vejo os jogos?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "onde ver clube",
+          "intencao": "pedido_conteudo",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 10,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0157",
+          "minute": 90,
+          "texto": "queria uma live só sobre as ligas femininas pra gente saber onde assistir",
+          "tema": "competicoes_pos_copa",
+          "subtema": "live sobre ligas femininas",
+          "intencao": "pedido_conteudo",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0159",
+          "minute": 92,
+          "texto": "podiam fazer um programa explicando como funciona o campeonato feminino",
+          "tema": "competicoes_pos_copa",
+          "subtema": "programa explicativo campeonato feminino",
+          "intencao": "pedido_conteudo",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 7,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0161",
+          "minute": 93,
+          "texto": "a Lis Maré joga no Atlético Serra Azul? os jogos de lá passam onde?",
+          "tema": "competicoes_pos_copa",
+          "subtema": "onde ver clube",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 10,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 49,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "atleta_perfil",
+      "rank": 2,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 57.5,
+      "coverage_json": "{\"cobertura\": 20.0, \"soma_pesos\": 1.0, \"itens\": [{\"id\": \"cat-20\", \"titulo\": \"Perfil: Tainá Brisa, a camisa 10 da Aurora\", \"tipo\": \"video\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0156",
+        "cm-0133",
+        "cm-0108",
+        "cm-0097",
+        "cm-0095",
+        "cm-0075",
+        "cm-0058",
+        "cm-0056"
+      ],
+      "recommendation_ai_run_id": 12,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 54.2,
+        "crescimento": 0.0,
+        "intencao": 100.0,
+        "cobertura": 20.0
+      },
+      "contribuicoes": {
+        "demanda": 13.6,
+        "crescimento": 0.0,
+        "intencao": 20.0,
+        "lacuna": 24.0
+      },
+      "brutos": {
+        "mencoes": 13,
+        "autores": 13,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 13,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 3,
+          "anterior": 3,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "suavizado": 0.0,
+          "status": "ok",
+          "fator": 0.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "clube de rute solano",
+        "história da atleta",
+        "idade atleta",
+        "origem atleta",
+        "origem da Lis Maré",
+        "origem da duda sereno",
+        "posicao atleta",
+        "posicao original da Tainá Brisa",
+        "posição atleta",
+        "quem é camisa 7"
+      ],
+      "coverage": {
+        "cobertura": 20.0,
+        "soma_pesos": 1.0,
+        "itens": [
+          {
+            "id": "cat-20",
+            "titulo": "Perfil: Tainá Brisa, a camisa 10 da Aurora",
+            "tipo": "video",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "atleta_perfil",
+        "resumo": "A oportunidade está relacionada a dúvidas sobre o perfil de atletas, com foco em origens, posições e histórico. A intenção é alta, mas a cobertura é baixa.",
+        "evidencias_ids": [
+          "cm-0056",
+          "cm-0058",
+          "cm-0075",
+          "cm-0095",
+          "cm-0097",
+          "cm-0108",
+          "cm-0133",
+          "cm-0156"
+        ],
+        "justificativa": "A oportunidade apresenta uma intenção de 100 pontos, indicando que o público está buscando informações sobre o perfil de atletas, como origem, posição e histórico. As dúvidas surgem em diferentes momentos da transmissão, sugerindo que há interesse por conteúdo detalhado sobre os atletas. No entanto, a cobertura no catálogo fictício é baixa (20 pontos), o que limita a disponibilidade do conteúdo. O crescimento é zero, o que pode indicar que a demanda não está aumentando no momento. A demanda é moderada (54,2 pontos), o que sugere que há interesse, mas não em níveis elevados.",
+        "proposta_editorial": "Recomenda-se a criação de conteúdo informativo sobre os atletas envolvidos, abordando suas origens, posições e históricos, para atender à intenção do público. É necessário verificar se há conteúdo disponível em acervos reais, já que a cobertura medida foi apenas no catálogo fictício.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "A oportunidade pode ser aproveitada para reter o público com conteúdo detalhado sobre os atletas, aumentando o engajamento e a retenção de espectadores.",
+        "limitacoes": [
+          "Cobertura no catálogo fictício é baixa, o que limita a disponibilidade do conteúdo.",
+          "Demanda é moderada, o que sugere que o interesse não é elevado.",
+          "Não há evidências de interesse comercial, o que limita a possibilidade de monetização.",
+          "Crescimento é zero, o que indica que a demanda não está aumentando no momento.",
+          "As dúvidas surgem em diferentes momentos da transmissão, o que pode indicar que o conteúdo não está sendo oferecido de forma consistente."
+        ],
+        "verificar": [
+          "Verificar se há conteúdo disponível em acervos reais, já que a cobertura medida foi apenas no catálogo fictício.",
+          "Verificar se há interesse comercial em relação aos atletas envolvidos.",
+          "Verificar se há possibilidade de aumentar a demanda com conteúdo detalhado sobre os atletas."
+        ],
+        "proxima_acao": "Recomenda-se a criação de conteúdo informativo sobre os atletas envolvidos, abordando suas origens, posições e históricos, para atender à intenção do público."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0056",
+          "minute": 31,
+          "texto": "de onde é a Lis Maré? nunca tinha visto jogar",
+          "tema": "atleta_perfil",
+          "subtema": "origem da Lis Maré",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0058",
+          "minute": 33,
+          "texto": "qual a posição original da Tainá Brisa?",
+          "tema": "atleta_perfil",
+          "subtema": "posicao original da Tainá Brisa",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0075",
+          "minute": 45,
+          "texto": "qual a posição original da duda sereno?",
+          "tema": "atleta_perfil",
+          "subtema": "posicao atleta",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0095",
+          "minute": 57,
+          "texto": "qual a posição original da lis maré?",
+          "tema": "atleta_perfil",
+          "subtema": "posição atleta",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 3,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0097",
+          "minute": 58,
+          "texto": "quantos anos tem a Rute Solano?",
+          "tema": "atleta_perfil",
+          "subtema": "idade atleta",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 7,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0108",
+          "minute": 67,
+          "texto": "a iara vento já jogou outra copa?",
+          "tema": "atleta_perfil",
+          "subtema": "história da atleta",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 8,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0133",
+          "minute": 81,
+          "texto": "quem é essa camisa 7? que jogadora",
+          "tema": "atleta_perfil",
+          "subtema": "quem é camisa 7",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0156",
+          "minute": 90,
+          "texto": "a Rute Solano já jogou outra copa?",
+          "tema": "atleta_perfil",
+          "subtema": "história da atleta",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 8,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 53,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "produtos_patrocinio",
+      "rank": 3,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 56.2,
+      "coverage_json": "{\"cobertura\": 0.0, \"soma_pesos\": 0, \"itens\": [], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0079",
+        "cm-0080",
+        "cm-0073",
+        "cm-0050"
+      ],
+      "recommendation_ai_run_id": 13,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 25.0,
+        "crescimento": 0.0,
+        "intencao": 100.0,
+        "cobertura": 0.0
+      },
+      "contribuicoes": {
+        "demanda": 6.2,
+        "crescimento": 0.0,
+        "intencao": 20.0,
+        "lacuna": 30.0
+      },
+      "brutos": {
+        "mencoes": 7,
+        "autores": 6,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 7,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 0,
+          "anterior": 0,
+          "absoluto": 0,
+          "relativo": null,
+          "suavizado": 0.0,
+          "status": "volume_insuficiente",
+          "fator": 0.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "onde comprar camisa",
+        "onde comprar chuteira",
+        "preço da camisa"
+      ],
+      "coverage": {
+        "cobertura": 0.0,
+        "soma_pesos": 0,
+        "itens": [],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "produtos_patrocinio",
+        "resumo": "A oportunidade apresenta forte intenção comercial, mas demanda e cobertura são baixas. A análise sugere que há interesse por produtos relacionados a atletas, mas não há dados suficientes para avaliar demanda ou cobertura real.",
+        "evidencias_ids": [
+          "cm-0050",
+          "cm-0073",
+          "cm-0080",
+          "cm-0079"
+        ],
+        "justificativa": "A intenção comercial está em 100 pontos, indicando forte interesse por parte do público por produtos como camisas e chuteiras. No entanto, a demanda e a cobertura estão em 0 pontos, o que sugere que não há dados suficientes para medir o interesse ou a disponibilidade do conteúdo. O crescimento também não foi possível devido ao volume insuficiente de mencões. As evidências mostram que o público busca informações sobre preços e onde adquirir os produtos, o que pode indicar potencial para parcerias com marcas ou varejistas.",
+        "proposta_editorial": "Recomenda-se revisão humana para verificar se há possibilidade de parceria com marcas ou varejistas, bem como para confirmar a disponibilidade de conteúdo relacionado aos produtos mencionados. A ausência de cobertura no catálogo fictício não implica ausência de conteúdo em acervos reais.",
+        "aplicacao_comercial": {
+          "fundamentada": true,
+          "texto": "Há evidência de intenção comercial com 4 mencões acionáveis, todas relacionadas a interesse por produtos esportivos."
+        },
+        "estrategia_retencao": "Recomenda-se monitorar o interesse por produtos esportivos e parcerias com marcas, além de verificar a disponibilidade de conteúdo relacionado aos produtos mencionados.",
+        "limitacoes": [
+          "Demanda e cobertura não foram medidas devido à ausência de dados suficientes.",
+          "O crescimento não foi possível devido ao volume insuficiente de mencões.",
+          "A cobertura no catálogo fictício não reflete a realidade de acervos reais."
+        ],
+        "verificar": [
+          "Verificar se há parcerias possíveis com marcas ou varejistas.",
+          "Confirmar a disponibilidade de conteúdo relacionado aos produtos mencionados.",
+          "Verificar se há possibilidade de aumentar a cobertura com novos conteúdos."
+        ],
+        "proxima_acao": "Revisar a oportunidade com a equipe editorial para avaliar a viabilidade de parcerias e a disponibilidade de conteúdo."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0050",
+          "minute": 29,
+          "texto": "queria o uniforme da goleira, alguém sabe onde acha",
+          "tema": "produtos_patrocinio",
+          "subtema": "",
+          "intencao": "interesse_comercial",
+          "sentimento": "neutro",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 4,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0073",
+          "minute": 42,
+          "texto": "onde compro a camisa da aurora? 😂",
+          "tema": "produtos_patrocinio",
+          "subtema": "onde comprar camisa",
+          "intencao": "interesse_comercial",
+          "sentimento": "neutro",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0080",
+          "minute": 48,
+          "texto": "quanto custa a camisa da duda sereno?",
+          "tema": "produtos_patrocinio",
+          "subtema": "preço da camisa",
+          "intencao": "interesse_comercial",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 1,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0079",
+          "minute": 48,
+          "texto": "a chuteira da Iara Vento é de qual marca? quero uma igual",
+          "tema": "produtos_patrocinio",
+          "subtema": "onde comprar chuteira",
+          "intencao": "interesse_comercial",
+          "sentimento": "neutro",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 51,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "historia_modalidade",
+      "rank": 4,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 52.6,
+      "coverage_json": "{\"cobertura\": 40.0, \"soma_pesos\": 2.0, \"itens\": [{\"id\": \"cat-21\", \"titulo\": \"A história das Copas femininas\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-22\", \"titulo\": \"Recordes das Copas femininas\", \"tipo\": \"artigo\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0154",
+        "cm-0134",
+        "cm-0116",
+        "cm-0068"
+      ],
+      "recommendation_ai_run_id": 14,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 25.0,
+        "crescimento": 33.3,
+        "intencao": 100.0,
+        "cobertura": 40.0
+      },
+      "contribuicoes": {
+        "demanda": 6.2,
+        "crescimento": 8.3,
+        "intencao": 20.0,
+        "lacuna": 18.0
+      },
+      "brutos": {
+        "mencoes": 6,
+        "autores": 6,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 6,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "suavizado": 0.333,
+          "status": "ok",
+          "fator": 33.3
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "historia atleta",
+        "participacao copa",
+        "primeira copa feminina",
+        "recordes de gols"
+      ],
+      "coverage": {
+        "cobertura": 40.0,
+        "soma_pesos": 2.0,
+        "itens": [
+          {
+            "id": "cat-21",
+            "titulo": "A história das Copas femininas",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-22",
+            "titulo": "Recordes das Copas femininas",
+            "tipo": "artigo",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "historia_modalidade",
+        "resumo": "A oportunidade está relacionada à história da modalidade, com foco em dados sobre a primeira copa feminina, recordes de gols e participação de atletas. A intenção do público é clara, com 100 pontos, indicando forte interesse em conteúdo informativo. A demanda e o crescimento são moderados, enquanto a cobertura no catálogo fictício é limitada.",
+        "evidencias_ids": [
+          "cm-0068",
+          "cm-0116",
+          "cm-0134",
+          "cm-0154"
+        ],
+        "justificativa": "A intenção do público é altamente direcionada para a busca de informações históricas sobre a modalidade, especialmente em torno da primeira copa feminina, recordes de gols e participação de atletas. Embora a cobertura no catálogo fictício seja limitada, há demanda e crescimento significativos, sugerindo potencial para conteúdo relevante. A ausência de evidências com intenção comercial indica que a recomendação não é fundamentada.",
+        "proposta_editorial": "Recomenda-se a criação de conteúdo informativo sobre a história da modalidade, com foco em dados sobre a primeira copa feminina, recordes de gols e participação de atletas. O conteúdo deve ser revisado para garantir precisão e relevância, considerando a demanda identificada.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "Priorizar a produção de conteúdo educativo e informativo sobre a história da modalidade, com base nas perguntas e interesses identificados. Aproveitar a alta intenção do público para engajar e reter o público em torno do tema.",
+        "limitacoes": [
+          "Cobertura limitada no catálogo fictício",
+          "Ausência de evidências com intenção comercial",
+          "Demanda e crescimento moderados"
+        ],
+        "verificar": [
+          "Se há conteúdo editorial existente sobre a história da modalidade",
+          "Se há possibilidade de parceria com atletas ou patrocinadores",
+          "Se há interesse em expandir a cobertura para outros temas relacionados"
+        ],
+        "proxima_acao": "Revisar o conteúdo proposto com a equipe editorial e verificar a existência de material já produzido sobre o tema. Avaliar a possibilidade de parcerias ou expansão da cobertura."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0068",
+          "minute": 39,
+          "texto": "a Lis Maré já jogou outra copa?",
+          "tema": "historia_modalidade",
+          "subtema": "participacao copa",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0116",
+          "minute": 72,
+          "texto": "quem tem o recorde de gols em copas femininas?",
+          "tema": "historia_modalidade",
+          "subtema": "recordes de gols",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 8,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0134",
+          "minute": 81,
+          "texto": "qual foi a primeira copa feminina?",
+          "tema": "historia_modalidade",
+          "subtema": "primeira copa feminina",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 1,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0154",
+          "minute": 89,
+          "texto": "faz um vídeo contando a história da Iara Vento",
+          "tema": "historia_modalidade",
+          "subtema": "historia atleta",
+          "intencao": "pedido_conteudo",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 10,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 54,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "tatica_escalacao",
+      "rank": 5,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 37.5,
+      "coverage_json": "{\"cobertura\": 100.0, \"soma_pesos\": 9.5, \"itens\": [{\"id\": \"cat-08\", \"titulo\": \"Pós-jogo ao vivo: Aurora x Boreal\", \"tipo\": \"live\", \"peso\": 0.5}, {\"id\": \"cat-09\", \"titulo\": \"Análise tática: a pressão alta da Aurora\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-10\", \"titulo\": \"Como a Boreal ocupa o meio-campo\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-11\", \"titulo\": \"Escalações prováveis da rodada\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-12\", \"titulo\": \"Substituições que mudaram jogos\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-13\", \"titulo\": \"Quadro tático com especialista\", \"tipo\": \"podcast\", \"peso\": 1.0}, {\"id\": \"cat-14\", \"titulo\": \"Linhas defensivas: quem marca melhor\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-26\", \"titulo\": \"Análise: o ataque da Boreal\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-28\", \"titulo\": \"Seleção da rodada\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-29\", \"titulo\": \"Jogadas ensaiadas que deram certo\", \"tipo\": \"corte\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0164",
+        "cm-0145",
+        "cm-0142",
+        "cm-0138",
+        "cm-0127",
+        "cm-0110",
+        "cm-0057",
+        "cm-0047"
+      ],
+      "recommendation_ai_run_id": 15,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 50.0,
+        "crescimento": 100.0,
+        "intencao": 0.0,
+        "cobertura": 100.0
+      },
+      "contribuicoes": {
+        "demanda": 12.5,
+        "crescimento": 25.0,
+        "intencao": 0.0,
+        "lacuna": 0.0
+      },
+      "brutos": {
+        "mencoes": 14,
+        "autores": 12,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 0,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 5,
+          "anterior": 1,
+          "absoluto": 4,
+          "relativo": 4.0,
+          "suavizado": 1.333,
+          "status": "ok",
+          "fator": 100.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "apoio atleta",
+        "desempenho zaga",
+        "dominio do meio campo",
+        "dominio meio campo",
+        "marcação",
+        "marcação da Boreal",
+        "marcação zaga",
+        "substituicao",
+        "zaga da Boreal"
+      ],
+      "coverage": {
+        "cobertura": 100.0,
+        "soma_pesos": 9.5,
+        "itens": [
+          {
+            "id": "cat-08",
+            "titulo": "Pós-jogo ao vivo: Aurora x Boreal",
+            "tipo": "live",
+            "peso": 0.5
+          },
+          {
+            "id": "cat-09",
+            "titulo": "Análise tática: a pressão alta da Aurora",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-10",
+            "titulo": "Como a Boreal ocupa o meio-campo",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-11",
+            "titulo": "Escalações prováveis da rodada",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-12",
+            "titulo": "Substituições que mudaram jogos",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-13",
+            "titulo": "Quadro tático com especialista",
+            "tipo": "podcast",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-14",
+            "titulo": "Linhas defensivas: quem marca melhor",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-26",
+            "titulo": "Análise: o ataque da Boreal",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-28",
+            "titulo": "Seleção da rodada",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-29",
+            "titulo": "Jogadas ensaiadas que deram certo",
+            "tipo": "corte",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "tatica_escalacao",
+        "resumo": "A oportunidade está relacionada à tática e escalação de times, com foco em substituições, domínio do meio-campo e marcação. A análise ocorre no minuto 95, com um score de 37,5 pontos. A demanda é moderada (50 pontos), mas o crescimento é alto (100 pontos), indicando um aumento significativo de menções recentes. A intenção é baixa (0 pontos), e a cobertura no catálogo fictício é completa (100 pontos).",
+        "evidencias_ids": [
+          "cm-0047",
+          "cm-0057",
+          "cm-0110",
+          "cm-0127",
+          "cm-0138",
+          "cm-0142",
+          "cm-0145",
+          "cm-0164"
+        ],
+        "justificativa": "A oportunidade apresenta crescimento de 100 pontos, com aumento de 4 autores na janela recente em comparação à anterior. As menções estão concentradas em substituições e domínio do meio-campo, além de críticas à marcação da Boreal. A cobertura no catálogo fictício é completa, mas não há evidências suficientes para uma recomendação comercial.",
+        "proposta_editorial": "Recomenda-se revisão humana para análise de conteúdo relacionado a substituições e táticas de domínio do meio-campo, com foco em jogos entre Aurora e Boreal. A oportunidade pode ser explorada em análises de jogos e táticas, mas não há evidências de interesse comercial.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "A oportunidade pode ser retida para análise de conteúdo tático, com potencial de engajamento com o público de futebol. A alta taxa de crescimento sugere que o tema pode ganhar relevância em breve.",
+        "limitacoes": [
+          "A intenção do público é baixa, o que limita a possibilidade de conversão em conteúdo comercial.",
+          "Não há menções atuantes ou ações diretas que possam ser convertidas em conteúdo monetizável.",
+          "A cobertura no catálogo fictício é completa, mas não garante a existência de conteúdo em acervos reais.",
+          "As menções estão dispersas e não formam um padrão claro de interesse.",
+          "A análise ocorre em um momento de alta intensidade do jogo, o que pode limitar a profundidade da cobertura."
+        ],
+        "verificar": [
+          "Se a Boreal e a Aurora possuem conteúdo tático ou de escalação em acervos reais.",
+          "Se há interesse comercial em táticas de substituição e domínio do meio-campo.",
+          "Se a marcação da Boreal é um tema relevante para o público.",
+          "Se há possibilidade de criar conteúdo com base nas menções de substituição e domínio do meio-campo.",
+          "Se a cobertura no catálogo fictício pode ser expandida para outros temas relacionados."
+        ],
+        "proxima_acao": "Revisar a oportunidade com base nas menções de substituição e domínio do meio-campo, avaliando a viabilidade de criar conteúdo tático com base nas observações do público."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0047",
+          "minute": 26,
+          "texto": "a substituição da boreal mudou o jogo",
+          "tema": "tatica_escalacao",
+          "subtema": "",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 4,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0057",
+          "minute": 31,
+          "texto": "a Boreal tá dominando o meio campo kkk",
+          "tema": "tatica_escalacao",
+          "subtema": "dominio do meio campo",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0110",
+          "minute": 70,
+          "texto": "a zaga da Aurora tá muito bem hoje",
+          "tema": "tatica_escalacao",
+          "subtema": "marcação zaga",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 3,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0127",
+          "minute": 77,
+          "texto": "a substituição da Aurora mudou o jogo",
+          "tema": "tatica_escalacao",
+          "subtema": "substituicao",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 2,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0138",
+          "minute": 82,
+          "texto": "essa marcação da Boreal tá muito alta",
+          "tema": "tatica_escalacao",
+          "subtema": "marcação da Boreal",
+          "intencao": "reclamacao",
+          "sentimento": "negativo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0142",
+          "minute": 84,
+          "texto": "a Aurora tá dominando o meio campo",
+          "tema": "tatica_escalacao",
+          "subtema": "dominio meio campo",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0145",
+          "minute": 85,
+          "texto": "a zaga da Boreal tá muito bem hoje !!",
+          "tema": "tatica_escalacao",
+          "subtema": "zaga da Boreal",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0164",
+          "minute": 95,
+          "texto": "vai Duda Sereno vai!!!",
+          "tema": "tatica_escalacao",
+          "subtema": "apoio atleta",
+          "intencao": "torcida",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 10,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 48,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "arbitragem_regras",
+      "rank": 6,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 34.4,
+      "coverage_json": "{\"cobertura\": 100.0, \"soma_pesos\": 5.5, \"itens\": [{\"id\": \"cat-07\", \"titulo\": \"Lances polêmicos da rodada\", \"tipo\": \"video\", \"peso\": 0.5}, {\"id\": \"cat-15\", \"titulo\": \"VAR explicado em 3 minutos\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-16\", \"titulo\": \"Impedimento: entenda a regra\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-17\", \"titulo\": \"Quando é pênalti? Guia rápido\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-18\", \"titulo\": \"Cartões e suspensões na Copa\", \"tipo\": \"artigo\", \"peso\": 1.0}, {\"id\": \"cat-19\", \"titulo\": \"Arbitragem comentada da rodada\", \"tipo\": \"podcast\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0143",
+        "cm-0123",
+        "cm-0163",
+        "cm-0153",
+        "cm-0086"
+      ],
+      "recommendation_ai_run_id": 16,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 62.5,
+        "crescimento": 50.0,
+        "intencao": 31.2,
+        "cobertura": 100.0
+      },
+      "contribuicoes": {
+        "demanda": 15.6,
+        "crescimento": 12.5,
+        "intencao": 6.2,
+        "lacuna": 0.0
+      },
+      "brutos": {
+        "mencoes": 16,
+        "autores": 15,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 5,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 4,
+          "anterior": 2,
+          "absoluto": 2,
+          "relativo": 1.0,
+          "suavizado": 0.5,
+          "status": "ok",
+          "fator": 50.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "anulacao impedimento",
+        "arbitragem elogiosa",
+        "cartão amarelo",
+        "decisao VAR",
+        "pênalti VAR"
+      ],
+      "coverage": {
+        "cobertura": 100.0,
+        "soma_pesos": 5.5,
+        "itens": [
+          {
+            "id": "cat-07",
+            "titulo": "Lances polêmicos da rodada",
+            "tipo": "video",
+            "peso": 0.5
+          },
+          {
+            "id": "cat-15",
+            "titulo": "VAR explicado em 3 minutos",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-16",
+            "titulo": "Impedimento: entenda a regra",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-17",
+            "titulo": "Quando é pênalti? Guia rápido",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-18",
+            "titulo": "Cartões e suspensões na Copa",
+            "tipo": "artigo",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-19",
+            "titulo": "Arbitragem comentada da rodada",
+            "tipo": "podcast",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "arbitragem_regras",
+        "resumo": "A oportunidade está relacionada a discussões sobre arbitragem, com foco em decisões de VAR, impedimentos e cartões amarelos. Há interesse em esclarecer regras e reações ao julgamento dos árbitros.",
+        "evidencias_ids": [
+          "cm-0086",
+          "cm-0123",
+          "cm-0143",
+          "cm-0153",
+          "cm-0163"
+        ],
+        "justificativa": "A oportunidade apresenta demanda moderada (62,5) e crescimento de 50,0, indicando aumento nas menções recentes. A intenção (31,2) sugere que o público está buscando esclarecimentos sobre regras e decisões arbitrais. A cobertura no catálogo fictício é total (100,0), o que reforça a relevância do tema. As menções incluem dúvidas sobre pênalti e VAR, além de elogios à arbitragem, indicando potencial para conteúdo informativo e análise.",
+        "proposta_editorial": "Recomenda-se revisão humana para desenvolver conteúdo que explique as regras de arbitragem, especialmente em relação a decisões de VAR e impedimentos, com base nas menções identificadas. É possível aproveitar o interesse em esclarecer dúvidas e reações ao julgamento dos árbitros.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "Priorizar a clareza e a objetividade no conteúdo, com foco em esclarecer dúvidas e apresentar as regras de arbitragem de forma acessível, considerando o interesse do público em entender decisões polêmicas.",
+        "limitacoes": [
+          "As menções são baseadas em comentários do público, que podem não refletir intenções reais de consumo.",
+          "Não há dados sobre engajamento ou audiência para fundamentar uma previsão de impacto.",
+          "A cobertura no catálogo fictício não garante que o conteúdo esteja disponível em acervos reais."
+        ],
+        "verificar": [
+          "Se o conteúdo sobre arbitragem e VAR está disponível em acervos reais.",
+          "Se há possibilidade de criar conteúdo complementar sobre regras de impedimento e pênalti.",
+          "Se há interesse em desenvolver conteúdo com base nas reações ao julgamento dos árbitros."
+        ],
+        "proxima_acao": "Revisar a oportunidade com a equipe editorial para definir a abordagem do conteúdo e verificar a disponibilidade do material."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0086",
+          "minute": 51,
+          "texto": "cartão amarelo merecido",
+          "tema": "arbitragem_regras",
+          "subtema": "cartão amarelo",
+          "intencao": "reclamacao",
+          "sentimento": "negativo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 3,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0123",
+          "minute": 75,
+          "texto": "foi pênalti ou não? o var vai olhar?",
+          "tema": "arbitragem_regras",
+          "subtema": "decisao VAR",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.7,
+          "classificacao_ai_run_id": 2,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0143",
+          "minute": 84,
+          "texto": "foi pênalti ou não? o VAR vai olhar? kkk",
+          "tema": "arbitragem_regras",
+          "subtema": "pênalti VAR",
+          "intencao": "duvida",
+          "sentimento": "neutro",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0153",
+          "minute": 89,
+          "texto": "nossa que arbitragem MARAVILHOSA hein, parabéns",
+          "tema": "arbitragem_regras",
+          "subtema": "arbitragem elogiosa",
+          "intencao": "reclamacao",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 8,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0163",
+          "minute": 94,
+          "texto": "impedimento claríssimo, bem anulado",
+          "tema": "arbitragem_regras",
+          "subtema": "anulacao impedimento",
+          "intencao": "reclamacao",
+          "sentimento": "negativo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 2,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 52,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "lance_jogo",
+      "rank": 7,
+      "eligible": true,
+      "ineligibility_reasons": [],
+      "priority_score": 18.8,
+      "coverage_json": "{\"cobertura\": 100.0, \"soma_pesos\": 13.0, \"itens\": [{\"id\": \"cat-01\", \"titulo\": \"Melhores momentos: Aurora x Boreal (1º tempo)\", \"tipo\": \"corte\", \"peso\": 1.0}, {\"id\": \"cat-02\", \"titulo\": \"Todos os gols da fase de grupos\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-03\", \"titulo\": \"Top 10 defesas da Copa\", \"tipo\": \"corte\", \"peso\": 1.0}, {\"id\": \"cat-04\", \"titulo\": \"Dribles mais bonitos da rodada\", \"tipo\": \"corte\", \"peso\": 1.0}, {\"id\": \"cat-05\", \"titulo\": \"Gols da rodada comentados\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-06\", \"titulo\": \"Chutes na trave e quase-gols\", \"tipo\": \"corte\", \"peso\": 1.0}, {\"id\": \"cat-07\", \"titulo\": \"Lances polêmicos da rodada\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-08\", \"titulo\": \"Pós-jogo ao vivo: Aurora x Boreal\", \"tipo\": \"live\", \"peso\": 1.0}, {\"id\": \"cat-24\", \"titulo\": \"Resenha pós-jogo com a torcida\", \"tipo\": \"live\", \"peso\": 1.0}, {\"id\": \"cat-25\", \"titulo\": \"Gols de cabeça mais bonitos\", \"tipo\": \"corte\", \"peso\": 1.0}, {\"id\": \"cat-26\", \"titulo\": \"Análise: o ataque da Boreal\", \"tipo\": \"artigo\", \"peso\": 0.5}, {\"id\": \"cat-27\", \"titulo\": \"Maiores goleiras da competição\", \"tipo\": \"video\", \"peso\": 1.0}, {\"id\": \"cat-29\", \"titulo\": \"Jogadas ensaiadas que deram certo\", \"tipo\": \"corte\", \"peso\": 0.5}, {\"id\": \"cat-30\", \"titulo\": \"Reações da torcida aos gols\", \"tipo\": \"corte\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0136",
+        "cm-0132",
+        "cm-0113",
+        "cm-0085",
+        "cm-0088",
+        "cm-0067",
+        "cm-0037",
+        "cm-0039"
+      ],
+      "recommendation_ai_run_id": 17,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 75.0,
+        "crescimento": 0.0,
+        "intencao": 0.0,
+        "cobertura": 100.0
+      },
+      "contribuicoes": {
+        "demanda": 18.8,
+        "crescimento": 0.0,
+        "intencao": 0.0,
+        "lacuna": 0.0
+      },
+      "brutos": {
+        "mencoes": 20,
+        "autores": 18,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 0,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 2,
+          "anterior": 2,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "suavizado": 0.0,
+          "status": "ok",
+          "fator": 0.0
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "chute na trave",
+        "defesa atleta",
+        "defesa da Rute Solano",
+        "drible atleta",
+        "gol",
+        "gol da Rute Solano",
+        "gol da atleta",
+        "gol da iara vento",
+        "vitória da Aurora"
+      ],
+      "coverage": {
+        "cobertura": 100.0,
+        "soma_pesos": 13.0,
+        "itens": [
+          {
+            "id": "cat-01",
+            "titulo": "Melhores momentos: Aurora x Boreal (1º tempo)",
+            "tipo": "corte",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-02",
+            "titulo": "Todos os gols da fase de grupos",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-03",
+            "titulo": "Top 10 defesas da Copa",
+            "tipo": "corte",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-04",
+            "titulo": "Dribles mais bonitos da rodada",
+            "tipo": "corte",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-05",
+            "titulo": "Gols da rodada comentados",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-06",
+            "titulo": "Chutes na trave e quase-gols",
+            "tipo": "corte",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-07",
+            "titulo": "Lances polêmicos da rodada",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-08",
+            "titulo": "Pós-jogo ao vivo: Aurora x Boreal",
+            "tipo": "live",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-24",
+            "titulo": "Resenha pós-jogo com a torcida",
+            "tipo": "live",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-25",
+            "titulo": "Gols de cabeça mais bonitos",
+            "tipo": "corte",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-26",
+            "titulo": "Análise: o ataque da Boreal",
+            "tipo": "artigo",
+            "peso": 0.5
+          },
+          {
+            "id": "cat-27",
+            "titulo": "Maiores goleiras da competição",
+            "tipo": "video",
+            "peso": 1.0
+          },
+          {
+            "id": "cat-29",
+            "titulo": "Jogadas ensaiadas que deram certo",
+            "tipo": "corte",
+            "peso": 0.5
+          },
+          {
+            "id": "cat-30",
+            "titulo": "Reações da torcida aos gols",
+            "tipo": "corte",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": {
+        "tema": "lance_jogo",
+        "resumo": "O lance ocorrido no minuto 95 apresenta alta demanda e cobertura completa, mas com baixa intenção e crescimento. Há menções a gols e ações de jogadores, mas não há evidências de interesse comercial.",
+        "evidencias_ids": [
+          "cm-0037",
+          "cm-0039",
+          "cm-0067",
+          "cm-0085",
+          "cm-0088",
+          "cm-0113",
+          "cm-0132",
+          "cm-0136"
+        ],
+        "justificativa": "O lance no minuto 95 apresenta demanda de 75 pontos, indicando interesse do público, e cobertura de 100 pontos, mostrando que o conteúdo está disponível no catálogo fictício. No entanto, a intenção e o crescimento são zero, o que sugere que o lance não gerou reações ou aumento de engajamento. As menções estão concentradas em gols e ações de jogadores, mas não há evidências de interesse comercial.",
+        "proposta_editorial": "Recomenda-se revisão humana para avaliação da relevância do lance e possíveis oportunidades de conteúdo editorial, considerando a alta demanda e cobertura.",
+        "aplicacao_comercial": {
+          "fundamentada": false,
+          "texto": "Não há evidências suficientes para uma recomendação comercial."
+        },
+        "estrategia_retencao": "Recomenda-se manter o lance em destaque devido à alta demanda e cobertura, com foco em conteúdo editorial relacionado aos gols e ações dos jogadores.",
+        "limitacoes": [
+          "Não há evidências de interesse comercial.",
+          "A intenção e o crescimento são zero, o que limita a relevância do lance para estratégias de engajamento.",
+          "As menções estão concentradas em gols e ações, mas não há dados sobre reações ou discussões mais amplas."
+        ],
+        "verificar": [
+          "Se o conteúdo do lance está disponível em outros canais ou acervos reais.",
+          "Se há possibilidade de associar o lance a campanhas de marketing ou patrocínios.",
+          "Se há interesse em criar conteúdo editorial com base nas ações dos jogadores."
+        ],
+        "proxima_acao": "Revisar o lance com a equipe editorial para avaliar sua relevância e potencial de conteúdo editorial."
+      },
+      "evidencias": [
+        {
+          "id": "cm-0037",
+          "minute": 20,
+          "texto": "GOOOL DA Lis Maré!!!",
+          "tema": "lance_jogo",
+          "subtema": "",
+          "intencao": "torcida",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 4,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0039",
+          "minute": 20,
+          "texto": "que drible da Iara Vento meu deus",
+          "tema": "lance_jogo",
+          "subtema": "",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 4,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0067",
+          "minute": 37,
+          "texto": "é hoje que a Aurora ganha",
+          "tema": "lance_jogo",
+          "subtema": "vitória da Aurora",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0085",
+          "minute": 51,
+          "texto": "GOOOL DA Rute Solano!!!",
+          "tema": "lance_jogo",
+          "subtema": "gol da Rute Solano",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0088",
+          "minute": 51,
+          "texto": "que drible da rute solano meu deus kkk",
+          "tema": "lance_jogo",
+          "subtema": "drible atleta",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 6,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0113",
+          "minute": 71,
+          "texto": "GOOOL DA Tainá Brisa!!!",
+          "tema": "lance_jogo",
+          "subtema": "gol da atleta",
+          "intencao": "torcida",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 8,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0132",
+          "minute": 80,
+          "texto": "golaço da Duda Sereno, que chute",
+          "tema": "lance_jogo",
+          "subtema": "gol",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 3,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0136",
+          "minute": 81,
+          "texto": "que defesa da rute solano, salvou a boreal 👏",
+          "tema": "lance_jogo",
+          "subtema": "defesa da Rute Solano",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 5,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    },
+    {
+      "id": 55,
+      "pipeline_run_id": "20261226-103157-gap-e68a80",
+      "classify_run_id": "20261226-102928-classify-70f4f8",
+      "match_id": "partida-demo-01",
+      "until_minute": 95,
+      "topic": "transmissao",
+      "rank": null,
+      "eligible": false,
+      "ineligibility_reasons": [
+        "evidências distintas insuficientes (2 < 3)"
+      ],
+      "priority_score": 37.5,
+      "coverage_json": "{\"cobertura\": 20.0, \"soma_pesos\": 1.0, \"itens\": [{\"id\": \"cat-23\", \"titulo\": \"Bastidores da transmissão\", \"tipo\": \"video\", \"peso\": 1.0}], \"metodo\": \"100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5\", \"aviso\": \"Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial.\"}",
+      "evidence_comment_ids": [
+        "cm-0148",
+        "cm-0128"
+      ],
+      "recommendation_ai_run_id": null,
+      "mode": "real",
+      "status": "pendente",
+      "created_at": "2026-12-26T10:31:57+00:00",
+      "fatores": {
+        "demanda": 20.8,
+        "crescimento": 33.3,
+        "intencao": 0.0,
+        "cobertura": 20.0
+      },
+      "contribuicoes": {
+        "demanda": 5.2,
+        "crescimento": 8.3,
+        "intencao": 0.0,
+        "lacuna": 24.0
+      },
+      "brutos": {
+        "mencoes": 6,
+        "autores": 5,
+        "max_autores_entre_temas": 24,
+        "mencoes_acionaveis": 0,
+        "crescimento": {
+          "janela_min": 20,
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "suavizado": 0.333,
+          "status": "ok",
+          "fator": 33.3
+        }
+      },
+      "pesos": {
+        "demanda": 0.25,
+        "crescimento": 0.25,
+        "intencao": 0.2,
+        "lacuna": 0.3
+      },
+      "formula": "Score = 0,25×demanda + 0,25×crescimento + 0,20×intenção + 0,30×(100 − cobertura)",
+      "subtemas": [
+        "atraso da transmissao",
+        "imagem travando",
+        "narração"
+      ],
+      "coverage": {
+        "cobertura": 20.0,
+        "soma_pesos": 1.0,
+        "itens": [
+          {
+            "id": "cat-23",
+            "titulo": "Bastidores da transmissão",
+            "tipo": "video",
+            "peso": 1.0
+          }
+        ],
+        "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+        "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+      },
+      "recommendation": null,
+      "evidencias": [
+        {
+          "id": "cm-0128",
+          "minute": 77,
+          "texto": "narração top demais hoje",
+          "tema": "transmissao",
+          "subtema": "narração",
+          "intencao": "opiniao",
+          "sentimento": "positivo",
+          "confianca": 0.8,
+          "classificacao_ai_run_id": 2,
+          "is_synthetic": 1
+        },
+        {
+          "id": "cm-0148",
+          "minute": 87,
+          "texto": "imagem travando muito",
+          "tema": "transmissao",
+          "subtema": "imagem travando",
+          "intencao": "reclamacao",
+          "sentimento": "negativo",
+          "confianca": 0.9,
+          "classificacao_ai_run_id": 9,
+          "is_synthetic": 1
+        }
+      ],
+      "decisoes": []
+    }
+  ],
+  "chamadas_ia_recomendacao_validas": [
+    {
+      "id": 11,
+      "pipeline_run_id": "20261226-103157-recommend-08f065",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 13642,
+      "raw_output": "{\n  \"tema\": \"competicoes_pos_copa\",\n  \"resumo\": \"A oportunidade está relacionada a demanda por informações sobre competições femininas após a Copa do Mundo, com forte interesse em localizar transmissões e entender o funcionamento dos campeonatos. A cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial.\",\n  \"evidencias_ids\": [\"cm-0137\", \"cm-0139\", \"cm-0151\", \"cm-0150\", \"cm-0152\", \"cm-0157\", \"cm-0159\", \"cm-0161\"],\n  \"justificativa\": \"A oportunidade apresenta alta demanda (100) e crescimento (100), com intenção de 92,6, indicando forte interesse em conteúdo sobre competições femininas. As perguntas repetem-se sobre onde assistir, como acompanhar e explicações sobre o campeonato, sugerindo potencial para conteúdo informativo e orientação. A cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial para confirmar a disponibilidade real do conteúdo.\",\n  \"proposta_editorial\": \"Recomenda-se revisão humana para validar a necessidade de conteúdo informativo sobre competições femininas, incluindo tabelas, transmissões e explicações sobre o funcionamento dos campeonatos. A ausência de cobertura no catálogo fictício exige verificação com a equipe editorial.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"Priorizar a criação de conteúdo orientativo e informativo sobre competições femininas, com foco em respostas diretas às dúvidas identificadas, como localização de transmissões e explicações sobre o funcionamento dos campeonatos.\",\n  \"limitacoes\": [\n    \"Cobertura no catálogo fictício é zero, o que exige verificação com a equipe editorial.\",\n    \"Não há evidências de interesse comercial direto.\",\n    \"As perguntas são repetitivas, mas não indicam uma demanda única ou específica.\",\n    \"A intenção de 92,6 indica forte interesse, mas não garante engajamento comprovado.\",\n    \"Não há dados sobre audiência ou engajamento concretos.\"\n  ],\n  \"verificar\": [\n    \"Disponibilidade do conteúdo nos acervos reais, já que a cobertura no catálogo fictício é zero.\",\n    \"Existência de demanda real por conteúdo informativo sobre competições femininas.\",\n    \"Possibilidade de criar conteúdo orientativo e explicativo sobre o funcionamento dos campeonatos.\"\n  ],\n  \"proxima_acao\": \"Revisar com a equipe editorial para confirmar a disponibilidade do conteúdo e validar a necessidade de criar conteúdo informativo sobre competições femininas.\"\n}"
+    },
+    {
+      "id": 12,
+      "pipeline_run_id": "20261226-103210-recommend-85f5b1",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 14676,
+      "raw_output": "{\n  \"tema\": \"atleta_perfil\",\n  \"resumo\": \"A oportunidade está relacionada a dúvidas sobre o perfil de atletas, com foco em origens, posições e histórico. A intenção é alta, mas a cobertura é baixa.\",\n  \"evidencias_ids\": [\"cm-0056\", \"cm-0058\", \"cm-0075\", \"cm-0095\", \"cm-0097\", \"cm-0108\", \"cm-0133\", \"cm-0156\"],\n  \"justificativa\": \"A oportunidade apresenta uma intenção de 100 pontos, indicando que o público está buscando informações sobre o perfil de atletas, como origem, posição e histórico. As dúvidas surgem em diferentes momentos da transmissão, sugerindo que há interesse por conteúdo detalhado sobre os atletas. No entanto, a cobertura no catálogo fictício é baixa (20 pontos), o que limita a disponibilidade do conteúdo. O crescimento é zero, o que pode indicar que a demanda não está aumentando no momento. A demanda é moderada (54,2 pontos), o que sugere que há interesse, mas não em níveis elevados.\",\n  \"proposta_editorial\": \"Recomenda-se a criação de conteúdo informativo sobre os atletas envolvidos, abordando suas origens, posições e históricos, para atender à intenção do público. É necessário verificar se há conteúdo disponível em acervos reais, já que a cobertura medida foi apenas no catálogo fictício.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"A oportunidade pode ser aproveitada para reter o público com conteúdo detalhado sobre os atletas, aumentando o engajamento e a retenção de espectadores.\",\n  \"limitacoes\": [\n    \"Cobertura no catálogo fictício é baixa, o que limita a disponibilidade do conteúdo.\",\n    \"Demanda é moderada, o que sugere que o interesse não é elevado.\",\n    \"Não há evidências de interesse comercial, o que limita a possibilidade de monetização.\",\n    \"Crescimento é zero, o que indica que a demanda não está aumentando no momento.\",\n    \"As dúvidas surgem em diferentes momentos da transmissão, o que pode indicar que o conteúdo não está sendo oferecido de forma consistente.\"\n  ],\n  \"verificar\": [\n    \"Verificar se há conteúdo disponível em acervos reais, já que a cobertura medida foi apenas no catálogo fictício.\",\n    \"Verificar se há interesse comercial em relação aos atletas envolvidos.\",\n    \"Verificar se há possibilidade de aumentar a demanda com conteúdo detalhado sobre os atletas.\"\n  ],\n  \"proxima_acao\": \"Recomenda-se a criação de conteúdo informativo sobre os atletas envolvidos, abordando suas origens, posições e históricos, para atender à intenção do público.\"\n}"
+    },
+    {
+      "id": 13,
+      "pipeline_run_id": "20261226-103225-recommend-7d28dd",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 11853,
+      "raw_output": "{\n  \"tema\": \"produtos_patrocinio\",\n  \"resumo\": \"A oportunidade apresenta forte intenção comercial, mas demanda e cobertura são baixas. A análise sugere que há interesse por produtos relacionados a atletas, mas não há dados suficientes para avaliar demanda ou cobertura real.\",\n  \"evidencias_ids\": [\"cm-0050\", \"cm-0073\", \"cm-0080\", \"cm-0079\"],\n  \"justificativa\": \"A intenção comercial está em 100 pontos, indicando forte interesse por parte do público por produtos como camisas e chuteiras. No entanto, a demanda e a cobertura estão em 0 pontos, o que sugere que não há dados suficientes para medir o interesse ou a disponibilidade do conteúdo. O crescimento também não foi possível devido ao volume insuficiente de mencões. As evidências mostram que o público busca informações sobre preços e onde adquirir os produtos, o que pode indicar potencial para parcerias com marcas ou varejistas.\",\n  \"proposta_editorial\": \"Recomenda-se revisão humana para verificar se há possibilidade de parceria com marcas ou varejistas, bem como para confirmar a disponibilidade de conteúdo relacionado aos produtos mencionados. A ausência de cobertura no catálogo fictício não implica ausência de conteúdo em acervos reais.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": true,\n    \"texto\": \"Há evidência de intenção comercial com 4 mencões acionáveis, todas relacionadas a interesse por produtos esportivos.\"\n  },\n  \"estrategia_retencao\": \"Recomenda-se monitorar o interesse por produtos esportivos e parcerias com marcas, além de verificar a disponibilidade de conteúdo relacionado aos produtos mencionados.\",\n  \"limitacoes\": [\n    \"Demanda e cobertura não foram medidas devido à ausência de dados suficientes.\",\n    \"O crescimento não foi possível devido ao volume insuficiente de mencões.\",\n    \"A cobertura no catálogo fictício não reflete a realidade de acervos reais.\"\n  ],\n  \"verificar\": [\n    \"Verificar se há parcerias possíveis com marcas ou varejistas.\",\n    \"Confirmar a disponibilidade de conteúdo relacionado aos produtos mencionados.\",\n    \"Verificar se há possibilidade de aumentar a cobertura com novos conteúdos.\"\n  ],\n  \"proxima_acao\": \"Revisar a oportunidade com a equipe editorial para avaliar a viabilidade de parcerias e a disponibilidade de conteúdo.\"\n}"
+    },
+    {
+      "id": 14,
+      "pipeline_run_id": "20261226-103237-recommend-f2cd42",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 11517,
+      "raw_output": "{\n  \"tema\": \"historia_modalidade\",\n  \"resumo\": \"A oportunidade está relacionada à história da modalidade, com foco em dados sobre a primeira copa feminina, recordes de gols e participação de atletas. A intenção do público é clara, com 100 pontos, indicando forte interesse em conteúdo informativo. A demanda e o crescimento são moderados, enquanto a cobertura no catálogo fictício é limitada.\",\n  \"evidencias_ids\": [\"cm-0068\", \"cm-0116\", \"cm-0134\", \"cm-0154\"],\n  \"justificativa\": \"A intenção do público é altamente direcionada para a busca de informações históricas sobre a modalidade, especialmente em torno da primeira copa feminina, recordes de gols e participação de atletas. Embora a cobertura no catálogo fictício seja limitada, há demanda e crescimento significativos, sugerindo potencial para conteúdo relevante. A ausência de evidências com intenção comercial indica que a recomendação não é fundamentada.\",\n  \"proposta_editorial\": \"Recomenda-se a criação de conteúdo informativo sobre a história da modalidade, com foco em dados sobre a primeira copa feminina, recordes de gols e participação de atletas. O conteúdo deve ser revisado para garantir precisão e relevância, considerando a demanda identificada.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"Priorizar a produção de conteúdo educativo e informativo sobre a história da modalidade, com base nas perguntas e interesses identificados. Aproveitar a alta intenção do público para engajar e reter o público em torno do tema.\",\n  \"limitacoes\": [\n    \"Cobertura limitada no catálogo fictício\",\n    \"Ausência de evidências com intenção comercial\",\n    \"Demanda e crescimento moderados\"\n  ],\n  \"verificar\": [\n    \"Se há conteúdo editorial existente sobre a história da modalidade\",\n    \"Se há possibilidade de parceria com atletas ou patrocinadores\",\n    \"Se há interesse em expandir a cobertura para outros temas relacionados\"\n  ],\n  \"proxima_acao\": \"Revisar o conteúdo proposto com a equipe editorial e verificar a existência de material já produzido sobre o tema. Avaliar a possibilidade de parcerias ou expansão da cobertura.\"\n}"
+    },
+    {
+      "id": 15,
+      "pipeline_run_id": "20261226-103249-recommend-317920",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 15466,
+      "raw_output": "{\n  \"tema\": \"tatica_escalacao\",\n  \"resumo\": \"A oportunidade está relacionada à tática e escalação de times, com foco em substituições, domínio do meio-campo e marcação. A análise ocorre no minuto 95, com um score de 37,5 pontos. A demanda é moderada (50 pontos), mas o crescimento é alto (100 pontos), indicando um aumento significativo de menções recentes. A intenção é baixa (0 pontos), e a cobertura no catálogo fictício é completa (100 pontos).\",\n  \"evidencias_ids\": [\"cm-0047\", \"cm-0057\", \"cm-0110\", \"cm-0127\", \"cm-0138\", \"cm-0142\", \"cm-0145\", \"cm-0164\"],\n  \"justificativa\": \"A oportunidade apresenta crescimento de 100 pontos, com aumento de 4 autores na janela recente em comparação à anterior. As menções estão concentradas em substituições e domínio do meio-campo, além de críticas à marcação da Boreal. A cobertura no catálogo fictício é completa, mas não há evidências suficientes para uma recomendação comercial.\",\n  \"proposta_editorial\": \"Recomenda-se revisão humana para análise de conteúdo relacionado a substituições e táticas de domínio do meio-campo, com foco em jogos entre Aurora e Boreal. A oportunidade pode ser explorada em análises de jogos e táticas, mas não há evidências de interesse comercial.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"A oportunidade pode ser retida para análise de conteúdo tático, com potencial de engajamento com o público de futebol. A alta taxa de crescimento sugere que o tema pode ganhar relevância em breve.\",\n  \"limitacoes\": [\n    \"A intenção do público é baixa, o que limita a possibilidade de conversão em conteúdo comercial.\",\n    \"Não há menções atuantes ou ações diretas que possam ser convertidas em conteúdo monetizável.\",\n    \"A cobertura no catálogo fictício é completa, mas não garante a existência de conteúdo em acervos reais.\",\n    \"As menções estão dispersas e não formam um padrão claro de interesse.\",\n    \"A análise ocorre em um momento de alta intensidade do jogo, o que pode limitar a profundidade da cobertura.\"\n  ],\n  \"verificar\": [\n    \"Se a Boreal e a Aurora possuem conteúdo tático ou de escalação em acervos reais.\",\n    \"Se há interesse comercial em táticas de substituição e domínio do meio-campo.\",\n    \"Se a marcação da Boreal é um tema relevante para o público.\",\n    \"Se há possibilidade de criar conteúdo com base nas menções de substituição e domínio do meio-campo.\",\n    \"Se a cobertura no catálogo fictício pode ser expandida para outros temas relacionados.\"\n  ],\n  \"proxima_acao\": \"Revisar a oportunidade com base nas menções de substituição e domínio do meio-campo, avaliando a viabilidade de criar conteúdo tático com base nas observações do público.\"\n}"
+    },
+    {
+      "id": 16,
+      "pipeline_run_id": "20261226-103304-recommend-954739",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 12377,
+      "raw_output": "{\n  \"tema\": \"arbitragem_regras\",\n  \"resumo\": \"A oportunidade está relacionada a discussões sobre arbitragem, com foco em decisões de VAR, impedimentos e cartões amarelos. Há interesse em esclarecer regras e reações ao julgamento dos árbitros.\",\n  \"evidencias_ids\": [\"cm-0086\", \"cm-0123\", \"cm-0143\", \"cm-0153\", \"cm-0163\"],\n  \"justificativa\": \"A oportunidade apresenta demanda moderada (62,5) e crescimento de 50,0, indicando aumento nas menções recentes. A intenção (31,2) sugere que o público está buscando esclarecimentos sobre regras e decisões arbitrais. A cobertura no catálogo fictício é total (100,0), o que reforça a relevância do tema. As menções incluem dúvidas sobre pênalti e VAR, além de elogios à arbitragem, indicando potencial para conteúdo informativo e análise.\",\n  \"proposta_editorial\": \"Recomenda-se revisão humana para desenvolver conteúdo que explique as regras de arbitragem, especialmente em relação a decisões de VAR e impedimentos, com base nas menções identificadas. É possível aproveitar o interesse em esclarecer dúvidas e reações ao julgamento dos árbitros.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"Priorizar a clareza e a objetividade no conteúdo, com foco em esclarecer dúvidas e apresentar as regras de arbitragem de forma acessível, considerando o interesse do público em entender decisões polêmicas.\",\n  \"limitacoes\": [\n    \"As menções são baseadas em comentários do público, que podem não refletir intenções reais de consumo.\",\n    \"Não há dados sobre engajamento ou audiência para fundamentar uma previsão de impacto.\",\n    \"A cobertura no catálogo fictício não garante que o conteúdo esteja disponível em acervos reais.\"\n  ],\n  \"verificar\": [\n    \"Se o conteúdo sobre arbitragem e VAR está disponível em acervos reais.\",\n    \"Se há possibilidade de criar conteúdo complementar sobre regras de impedimento e pênalti.\",\n    \"Se há interesse em desenvolver conteúdo com base nas reações ao julgamento dos árbitros.\"\n  ],\n  \"proxima_acao\": \"Revisar a oportunidade com a equipe editorial para definir a abordagem do conteúdo e verificar a disponibilidade do material.\"\n}"
+    },
+    {
+      "id": 17,
+      "pipeline_run_id": "20261226-103316-recommend-fb4ee9",
+      "kind": "recommend",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "mode": "real",
+      "prompt_version": "recommend-v2",
+      "attempt": 1,
+      "valid": 1,
+      "error": null,
+      "latency_ms": 11303,
+      "raw_output": "{\n  \"tema\": \"lance_jogo\",\n  \"resumo\": \"O lance ocorrido no minuto 95 apresenta alta demanda e cobertura completa, mas com baixa intenção e crescimento. Há menções a gols e ações de jogadores, mas não há evidências de interesse comercial.\",\n  \"evidencias_ids\": [\"cm-0037\", \"cm-0039\", \"cm-0067\", \"cm-0085\", \"cm-0088\", \"cm-0113\", \"cm-0132\", \"cm-0136\"],\n  \"justificativa\": \"O lance no minuto 95 apresenta demanda de 75 pontos, indicando interesse do público, e cobertura de 100 pontos, mostrando que o conteúdo está disponível no catálogo fictício. No entanto, a intenção e o crescimento são zero, o que sugere que o lance não gerou reações ou aumento de engajamento. As menções estão concentradas em gols e ações de jogadores, mas não há evidências de interesse comercial.\",\n  \"proposta_editorial\": \"Recomenda-se revisão humana para avaliação da relevância do lance e possíveis oportunidades de conteúdo editorial, considerando a alta demanda e cobertura.\",\n  \"aplicacao_comercial\": {\n    \"fundamentada\": false,\n    \"texto\": \"Não há evidências suficientes para uma recomendação comercial.\"\n  },\n  \"estrategia_retencao\": \"Recomenda-se manter o lance em destaque devido à alta demanda e cobertura, com foco em conteúdo editorial relacionado aos gols e ações dos jogadores.\",\n  \"limitacoes\": [\n    \"Não há evidências de interesse comercial.\",\n    \"A intenção e o crescimento são zero, o que limita a relevância do lance para estratégias de engajamento.\",\n    \"As menções estão concentradas em gols e ações, mas não há dados sobre reações ou discussões mais amplas.\"\n  ],\n  \"verificar\": [\n    \"Se o conteúdo do lance está disponível em outros canais ou acervos reais.\",\n    \"Se há possibilidade de associar o lance a campanhas de marketing ou patrocínios.\",\n    \"Se há interesse em criar conteúdo editorial com base nas ações dos jogadores.\"\n  ],\n  \"proxima_acao\": \"Revisar o lance com a equipe editorial para avaliar sua relevância e potencial de conteúdo editorial.\"\n}"
+    }
+  ]
+}

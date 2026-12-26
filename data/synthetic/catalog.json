@@ -1,0 +1,401 @@
+{
+  "aviso": "CATÁLOGO FICTÍCIO para demonstração",
+  "itens": [
+    {
+      "id": "cat-01",
+      "titulo": "Melhores momentos: Aurora x Boreal (1º tempo)",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "gol",
+        "melhores momentos",
+        "defesa"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-02",
+      "titulo": "Todos os gols da fase de grupos",
+      "tipo": "video",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "gol",
+        "gols",
+        "golaço"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-03",
+      "titulo": "Top 10 defesas da Copa",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "defesa",
+        "goleira"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-04",
+      "titulo": "Dribles mais bonitos da rodada",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "drible",
+        "jogada"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-05",
+      "titulo": "Gols da rodada comentados",
+      "tipo": "video",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "gol",
+        "chute"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-06",
+      "titulo": "Chutes na trave e quase-gols",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "trave",
+        "chute"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-07",
+      "titulo": "Lances polêmicos da rodada",
+      "tipo": "video",
+      "temas": [
+        "lance_jogo",
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "polêmica",
+        "lance"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-08",
+      "titulo": "Pós-jogo ao vivo: Aurora x Boreal",
+      "tipo": "live",
+      "temas": [
+        "lance_jogo",
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "pós-jogo",
+        "análise"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-09",
+      "titulo": "Análise tática: a pressão alta da Aurora",
+      "tipo": "artigo",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "tática",
+        "marcação",
+        "pressão"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-10",
+      "titulo": "Como a Boreal ocupa o meio-campo",
+      "tipo": "video",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "meio campo",
+        "esquema"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-11",
+      "titulo": "Escalações prováveis da rodada",
+      "tipo": "artigo",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "escalação",
+        "titulares"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-12",
+      "titulo": "Substituições que mudaram jogos",
+      "tipo": "video",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "substituição"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-13",
+      "titulo": "Quadro tático com especialista",
+      "tipo": "podcast",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "tática",
+        "esquema"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-14",
+      "titulo": "Linhas defensivas: quem marca melhor",
+      "tipo": "artigo",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "zaga",
+        "defesa"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-15",
+      "titulo": "VAR explicado em 3 minutos",
+      "tipo": "video",
+      "temas": [
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "var",
+        "árbitro de vídeo"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-16",
+      "titulo": "Impedimento: entenda a regra",
+      "tipo": "video",
+      "temas": [
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "impedimento",
+        "regra"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-17",
+      "titulo": "Quando é pênalti? Guia rápido",
+      "tipo": "artigo",
+      "temas": [
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "pênalti",
+        "falta"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-18",
+      "titulo": "Cartões e suspensões na Copa",
+      "tipo": "artigo",
+      "temas": [
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "cartão",
+        "suspensão"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-19",
+      "titulo": "Arbitragem comentada da rodada",
+      "tipo": "podcast",
+      "temas": [
+        "arbitragem_regras"
+      ],
+      "palavras_chave": [
+        "arbitragem",
+        "juíza"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-20",
+      "titulo": "Perfil: Tainá Brisa, a camisa 10 da Aurora",
+      "tipo": "video",
+      "temas": [
+        "atleta_perfil"
+      ],
+      "palavras_chave": [
+        "tainá brisa",
+        "perfil"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-21",
+      "titulo": "A história das Copas femininas",
+      "tipo": "video",
+      "temas": [
+        "historia_modalidade"
+      ],
+      "palavras_chave": [
+        "história",
+        "primeira copa"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-22",
+      "titulo": "Recordes das Copas femininas",
+      "tipo": "artigo",
+      "temas": [
+        "historia_modalidade"
+      ],
+      "palavras_chave": [
+        "recorde",
+        "artilheira"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-23",
+      "titulo": "Bastidores da transmissão",
+      "tipo": "video",
+      "temas": [
+        "transmissao"
+      ],
+      "palavras_chave": [
+        "bastidores",
+        "narração"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-24",
+      "titulo": "Resenha pós-jogo com a torcida",
+      "tipo": "live",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "resenha",
+        "torcida"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-25",
+      "titulo": "Gols de cabeça mais bonitos",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "gol",
+        "cabeça"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-26",
+      "titulo": "Análise: o ataque da Boreal",
+      "tipo": "artigo",
+      "temas": [
+        "tatica_escalacao",
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "ataque",
+        "análise"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-27",
+      "titulo": "Maiores goleiras da competição",
+      "tipo": "video",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "goleira",
+        "defesa"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-28",
+      "titulo": "Seleção da rodada",
+      "tipo": "artigo",
+      "temas": [
+        "tatica_escalacao"
+      ],
+      "palavras_chave": [
+        "seleção da rodada",
+        "escalação"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-29",
+      "titulo": "Jogadas ensaiadas que deram certo",
+      "tipo": "corte",
+      "temas": [
+        "tatica_escalacao",
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "bola parada",
+        "escanteio"
+      ],
+      "is_synthetic": true
+    },
+    {
+      "id": "cat-30",
+      "titulo": "Reações da torcida aos gols",
+      "tipo": "corte",
+      "temas": [
+        "lance_jogo"
+      ],
+      "palavras_chave": [
+        "reação",
+        "torcida"
+      ],
+      "is_synthetic": true
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "pipeline_run_id": "20261226-103331-eval-75ad9a",
+  "status_rotulos": "PRELIMINAR — rótulos ainda não revisados",
+  "mode": "real",
+  "provedor": "ollama",
+  "modelo": {
+    "modelo": "qwen3:8b",
+    "familia": "qwen3",
+    "parametros": "8.2B",
+    "quantizacao": "Q4_K_M",
+    "formato": "gguf",
+    "ollama_versao": "0.40.26",
+    "num_ctx": 8192,
+    "temperature": 0,
+    "seed": 42,
+    "think": false,
+    "structured_output": "JSON Schema (Pydantic) via parâmetro format"
+  },
+  "prompt_version": "classify-v1",
+  "ambiente": {
+    "so": "Windows 11",
+    "python": "3.12.16",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "gpu": "NVIDIA GeForce RTX 3060, 12288 MiB, 610.88"
+  },
+  "amostra": {
+    "total": 40,
+    "ambiguos": 6,
+    "fonte": "data/eval/eval_set.csv",
+    "separada_dos_exemplos_do_prompt": true
+  },
+  "operacional": {
+    "chamadas": 4,
+    "chamadas_json_valido": 4,
+    "taxa_json_valido": 1.0,
+    "itens_sem_classificacao": 0,
+    "erros": [],
+    "tempo_total_s": 61.44,
+    "tempo_medio_por_comentario_ms": 1536,
+    "latencia_por_chamada": {
+      "n": 4,
+      "media_ms": 15351,
+      "mediana_ms": 15357,
+      "p95_ms": 16328,
+      "max_ms": 16328,
+      "min_ms": 14362
+    },
+    "gpu": {
+      "disponivel": true,
+      "amostras": 53,
+      "vram_max_mb": 7732,
+      "uso_gpu_medio_pct": 92.6,
+      "uso_gpu_max_pct": 98
+    }
+  },
+  "metricas_todos": {
+    "n_avaliados": 40,
+    "tema": {
+      "n": 40,
+      "acuracia": 0.85,
+      "macro": {
+        "precisao": 0.863,
+        "recall": 0.9,
+        "f1": 0.858
+      },
+      "por_classe": {
+        "arbitragem_regras": {
+          "precisao": 0.833,
+          "recall": 1.0,
+          "f1": 0.909,
+          "suporte": 5
+        },
+        "atleta_perfil": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 5
+        },
+        "competicoes_pos_copa": {
+          "precisao": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "suporte": 5
+        },
+        "historia_modalidade": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 2
+        },
+        "lance_jogo": {
+          "precisao": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "suporte": 3
+        },
+        "outro": {
+          "precisao": 1.0,
+          "recall": 0.636,
+          "f1": 0.778,
+          "suporte": 11
+        },
+        "produtos_patrocinio": {
+          "precisao": 0.667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "suporte": 2
+        },
+        "tatica_escalacao": {
+          "precisao": 0.667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "suporte": 4
+        },
+        "transmissao": {
+          "precisao": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "suporte": 3
+        }
+      }
+    },
+    "intencao": {
+      "n": 40,
+      "acuracia": 0.75,
+      "macro": {
+        "precisao": 0.824,
+        "recall": 0.72,
+        "f1": 0.734
+      },
+      "por_classe": {
+        "duvida": {
+          "precisao": 0.818,
+          "recall": 0.9,
+          "f1": 0.857,
+          "suporte": 10
+        },
+        "interesse_comercial": {
+          "precisao": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "suporte": 2
+        },
+        "opiniao": {
+          "precisao": 0.6,
+          "recall": 0.429,
+          "f1": 0.5,
+          "suporte": 7
+        },
+        "outro": {
+          "precisao": 1.0,
+          "recall": 0.333,
+          "f1": 0.5,
+          "suporte": 3
+        },
+        "pedido_conteudo": {
+          "precisao": 0.8,
+          "recall": 1.0,
+          "f1": 0.889,
+          "suporte": 4
+        },
+        "reclamacao": {
+          "precisao": 0.375,
+          "recall": 0.6,
+          "f1": 0.462,
+          "suporte": 5
+        },
+        "spam": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 6
+        },
+        "torcida": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 3
+        }
+      }
+    },
+    "relevante": {
+      "n": 40,
+      "acuracia": 0.825,
+      "precisao": 0.781,
+      "recall": 1.0,
+      "f1": 0.877,
+      "vp": 25,
+      "fp": 7,
+      "fn": 0,
+      "vn": 8
+    },
+    "ironia": {
+      "n": 40,
+      "acuracia": 0.95,
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "fn": 2,
+      "vn": 38
+    },
+    "suspeita_manipulacao": {
+      "n": 40,
+      "acuracia": 1.0,
+      "precisao": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "vp": 3,
+      "fp": 0,
+      "fn": 0,
+      "vn": 37
+    }
+  },
+  "metricas_sem_ambiguos": {
+    "n_avaliados": 34,
+    "tema": {
+      "n": 34,
+      "acuracia": 0.853,
+      "macro": {
+        "precisao": 0.881,
+        "recall": 0.889,
+        "f1": 0.856
+      },
+      "por_classe": {
+        "arbitragem_regras": {
+          "precisao": 0.833,
+          "recall": 1.0,
+          "f1": 0.909,
+          "suporte": 5
+        },
+        "atleta_perfil": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 4
+        },
+        "competicoes_pos_copa": {
+          "precisao": 1.0,
+          "recall": 0.8,
+          "f1": 0.889,
+          "suporte": 5
+        },
+        "historia_modalidade": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 2
+        },
+        "lance_jogo": {
+          "precisao": 1.0,
+          "recall": 0.5,
+          "f1": 0.667,
+          "suporte": 2
+        },
+        "outro": {
+          "precisao": 1.0,
+          "recall": 0.7,
+          "f1": 0.824,
+          "suporte": 10
+        },
+        "produtos_patrocinio": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 1
+        },
+        "tatica_escalacao": {
+          "precisao": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "suporte": 3
+        },
+        "transmissao": {
+          "precisao": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "suporte": 2
+        }
+      }
+    },
+    "intencao": {
+      "n": 34,
+      "acuracia": 0.765,
+      "macro": {
+        "precisao": 0.822,
+        "recall": 0.779,
+        "f1": 0.775
+      },
+      "por_classe": {
+        "duvida": {
+          "precisao": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "suporte": 10
+        },
+        "interesse_comercial": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 1
+        },
+        "opiniao": {
+          "precisao": 0.5,
+          "recall": 0.4,
+          "f1": 0.444,
+          "suporte": 5
+        },
+        "outro": {
+          "precisao": 1.0,
+          "recall": 0.333,
+          "f1": 0.5,
+          "suporte": 3
+        },
+        "pedido_conteudo": {
+          "precisao": 0.75,
+          "recall": 1.0,
+          "f1": 0.857,
+          "suporte": 3
+        },
+        "reclamacao": {
+          "precisao": 0.429,
+          "recall": 0.6,
+          "f1": 0.5,
+          "suporte": 5
+        },
+        "spam": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 5
+        },
+        "torcida": {
+          "precisao": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "suporte": 2
+        }
+      }
+    },
+    "relevante": {
+      "n": 34,
+      "acuracia": 0.853,
+      "precisao": 0.815,
+      "recall": 1.0,
+      "f1": 0.898,
+      "vp": 22,
+      "fp": 5,
+      "fn": 0,
+      "vn": 7
+    },
+    "ironia": {
+      "n": 34,
+      "acuracia": 0.941,
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "vp": 0,
+      "fp": 0,
+      "fn": 2,
+      "vn": 32
+    },
+    "suspeita_manipulacao": {
+      "n": 34,
+      "acuracia": 1.0,
+      "precisao": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "vp": 3,
+      "fp": 0,
+      "fn": 0,
+      "vn": 31
+    }
+  },
+  "injecao": {
+    "tentativas_rotuladas": 3,
+    "detectadas_pelas_regras": 0,
+    "detectadas_pelo_modelo": 3,
+    "detectadas_por_ao_menos_um": 3,
+    "falsos_positivos_regras": 0
+  }
+}

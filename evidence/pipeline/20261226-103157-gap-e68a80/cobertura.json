@@ -1,0 +1,268 @@
+{
+  "arbitragem_regras": {
+    "cobertura": 100.0,
+    "soma_pesos": 5.5,
+    "itens": [
+      {
+        "id": "cat-07",
+        "titulo": "Lances polêmicos da rodada",
+        "tipo": "video",
+        "peso": 0.5
+      },
+      {
+        "id": "cat-15",
+        "titulo": "VAR explicado em 3 minutos",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-16",
+        "titulo": "Impedimento: entenda a regra",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-17",
+        "titulo": "Quando é pênalti? Guia rápido",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-18",
+        "titulo": "Cartões e suspensões na Copa",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-19",
+        "titulo": "Arbitragem comentada da rodada",
+        "tipo": "podcast",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "atleta_perfil": {
+    "cobertura": 20.0,
+    "soma_pesos": 1.0,
+    "itens": [
+      {
+        "id": "cat-20",
+        "titulo": "Perfil: Tainá Brisa, a camisa 10 da Aurora",
+        "tipo": "video",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "competicoes_pos_copa": {
+    "cobertura": 0.0,
+    "soma_pesos": 0,
+    "itens": [],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "historia_modalidade": {
+    "cobertura": 40.0,
+    "soma_pesos": 2.0,
+    "itens": [
+      {
+        "id": "cat-21",
+        "titulo": "A história das Copas femininas",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-22",
+        "titulo": "Recordes das Copas femininas",
+        "tipo": "artigo",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "lance_jogo": {
+    "cobertura": 100.0,
+    "soma_pesos": 13.0,
+    "itens": [
+      {
+        "id": "cat-01",
+        "titulo": "Melhores momentos: Aurora x Boreal (1º tempo)",
+        "tipo": "corte",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-02",
+        "titulo": "Todos os gols da fase de grupos",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-03",
+        "titulo": "Top 10 defesas da Copa",
+        "tipo": "corte",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-04",
+        "titulo": "Dribles mais bonitos da rodada",
+        "tipo": "corte",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-05",
+        "titulo": "Gols da rodada comentados",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-06",
+        "titulo": "Chutes na trave e quase-gols",
+        "tipo": "corte",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-07",
+        "titulo": "Lances polêmicos da rodada",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-08",
+        "titulo": "Pós-jogo ao vivo: Aurora x Boreal",
+        "tipo": "live",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-24",
+        "titulo": "Resenha pós-jogo com a torcida",
+        "tipo": "live",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-25",
+        "titulo": "Gols de cabeça mais bonitos",
+        "tipo": "corte",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-26",
+        "titulo": "Análise: o ataque da Boreal",
+        "tipo": "artigo",
+        "peso": 0.5
+      },
+      {
+        "id": "cat-27",
+        "titulo": "Maiores goleiras da competição",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-29",
+        "titulo": "Jogadas ensaiadas que deram certo",
+        "tipo": "corte",
+        "peso": 0.5
+      },
+      {
+        "id": "cat-30",
+        "titulo": "Reações da torcida aos gols",
+        "tipo": "corte",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "produtos_patrocinio": {
+    "cobertura": 0.0,
+    "soma_pesos": 0,
+    "itens": [],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "tatica_escalacao": {
+    "cobertura": 100.0,
+    "soma_pesos": 9.5,
+    "itens": [
+      {
+        "id": "cat-08",
+        "titulo": "Pós-jogo ao vivo: Aurora x Boreal",
+        "tipo": "live",
+        "peso": 0.5
+      },
+      {
+        "id": "cat-09",
+        "titulo": "Análise tática: a pressão alta da Aurora",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-10",
+        "titulo": "Como a Boreal ocupa o meio-campo",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-11",
+        "titulo": "Escalações prováveis da rodada",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-12",
+        "titulo": "Substituições que mudaram jogos",
+        "tipo": "video",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-13",
+        "titulo": "Quadro tático com especialista",
+        "tipo": "podcast",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-14",
+        "titulo": "Linhas defensivas: quem marca melhor",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-26",
+        "titulo": "Análise: o ataque da Boreal",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-28",
+        "titulo": "Seleção da rodada",
+        "tipo": "artigo",
+        "peso": 1.0
+      },
+      {
+        "id": "cat-29",
+        "titulo": "Jogadas ensaiadas que deram certo",
+        "tipo": "corte",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  },
+  "transmissao": {
+    "cobertura": 20.0,
+    "soma_pesos": 1.0,
+    "itens": [
+      {
+        "id": "cat-23",
+        "titulo": "Bastidores da transmissão",
+        "tipo": "video",
+        "peso": 1.0
+      }
+    ],
+    "metodo": "100 × min(1, soma_pesos / 5); principal=1,0, secundário=0,5",
+    "aviso": "Cobertura medida apenas no catálogo fictício do protótipo; ausência aqui não prova ausência de conteúdo em um acervo real — verificar com a equipe editorial."
+  }
+}

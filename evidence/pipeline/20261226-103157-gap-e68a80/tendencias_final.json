@@ -1,0 +1,354 @@
+{
+  "arbitragem_regras": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 5,
+      "mencoes": 5
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 4,
+      "mencoes": 5
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 1,
+      "mencoes": 1
+    }
+  ],
+  "atleta_perfil": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 1,
+      "mencoes": 1
+    }
+  ],
+  "competicoes_pos_copa": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 5,
+      "mencoes": 6
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 10,
+      "mencoes": 10
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 3,
+      "mencoes": 3
+    }
+  ],
+  "historia_modalidade": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 0,
+      "mencoes": 0
+    }
+  ],
+  "lance_jogo": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 4,
+      "mencoes": 4
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 4,
+      "mencoes": 4
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 4,
+      "mencoes": 4
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 4,
+      "mencoes": 4
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 0,
+      "mencoes": 0
+    }
+  ],
+  "produtos_patrocinio": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 0,
+      "mencoes": 0
+    }
+  ],
+  "tatica_escalacao": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 3,
+      "mencoes": 3
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 4,
+      "mencoes": 4
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 1,
+      "mencoes": 1
+    }
+  ],
+  "transmissao": [
+    {
+      "de": 0,
+      "ate": 14,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 15,
+      "ate": 29,
+      "autores": 0,
+      "mencoes": 0
+    },
+    {
+      "de": 30,
+      "ate": 44,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 45,
+      "ate": 59,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 60,
+      "ate": 74,
+      "autores": 1,
+      "mencoes": 1
+    },
+    {
+      "de": 75,
+      "ate": 89,
+      "autores": 2,
+      "mencoes": 2
+    },
+    {
+      "de": 90,
+      "ate": 95,
+      "autores": 0,
+      "mencoes": 0
+    }
+  ]
+}

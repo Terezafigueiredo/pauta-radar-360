@@ -1,0 +1,142 @@
+{
+  "tipo": "execucao_real_completa",
+  "mode": "real",
+  "gap_run_final": "20261226-103157-gap-e68a80",
+  "gap_runs_por_minuto": {
+    "15": "20261226-103156-gap-8063bd",
+    "30": "20261226-103156-gap-7d9d4d",
+    "45": "20261226-103157-gap-04c428",
+    "60": "20261226-103157-gap-102e4a",
+    "75": "20261226-103157-gap-8dbfa6",
+    "90": "20261226-103157-gap-05544e",
+    "95": "20261226-103157-gap-e68a80"
+  },
+  "classify_run": "20261226-102928-classify-70f4f8",
+  "modelo": {
+    "modelo": "qwen3:8b",
+    "familia": "qwen3",
+    "parametros": "8.2B",
+    "quantizacao": "Q4_K_M",
+    "formato": "gguf",
+    "ollama_versao": "0.40.26",
+    "num_ctx": 8192,
+    "temperature": 0,
+    "seed": 42,
+    "think": false,
+    "structured_output": "JSON Schema (Pydantic) via parâmetro format"
+  },
+  "ambiente": {
+    "so": "Windows 11",
+    "python": "3.12.16",
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "gpu": "NVIDIA GeForce RTX 3060, 12288 MiB, 610.88"
+  },
+  "versoes": {
+    "prompt_classificacao": "classify-v1",
+    "prompt_recomendacao": "recommend-v2",
+    "motor_gap": "gap-v1"
+  },
+  "dados": {
+    "origem": "data/synthetic/comments_demo.csv (FICTÍCIO, seed=42)",
+    "itens_catalogo": 30
+  },
+  "tempos": {
+    "limpeza_e_carga_s": 0.025,
+    "aquecimento_modelo_s": 70.32,
+    "classificacao_ia_s": 148.26,
+    "motor_gap_todos_minutos_s": 0.203,
+    "sensibilidade_s": 0.003,
+    "recomendacoes_ia_s": 91.17
+  },
+  "gpu": {
+    "disponivel": true,
+    "amostras": 201,
+    "vram_max_mb": 7837,
+    "uso_gpu_medio_pct": 91.9,
+    "uso_gpu_max_pct": 100
+  },
+  "classificacao": {
+    "lotes": 10,
+    "lotes_validos": 10,
+    "lotes_validos_1a_tentativa": 10
+  },
+  "recomendacoes": [
+    {
+      "tema": "competicoes_pos_copa",
+      "opportunity_id": 50,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 13642,
+      "ai_run_ids": [
+        11
+      ]
+    },
+    {
+      "tema": "atleta_perfil",
+      "opportunity_id": 49,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 14676,
+      "ai_run_ids": [
+        12
+      ]
+    },
+    {
+      "tema": "produtos_patrocinio",
+      "opportunity_id": 53,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 11853,
+      "ai_run_ids": [
+        13
+      ]
+    },
+    {
+      "tema": "historia_modalidade",
+      "opportunity_id": 51,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 11517,
+      "ai_run_ids": [
+        14
+      ]
+    },
+    {
+      "tema": "tatica_escalacao",
+      "opportunity_id": 54,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 15466,
+      "ai_run_ids": [
+        15
+      ]
+    },
+    {
+      "tema": "arbitragem_regras",
+      "opportunity_id": 48,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 12377,
+      "ai_run_ids": [
+        16
+      ]
+    },
+    {
+      "tema": "lance_jogo",
+      "opportunity_id": 52,
+      "valida": true,
+      "tentativas": 1,
+      "erros_de_validacao": [],
+      "latencia_ms": 11303,
+      "ai_run_ids": [
+        17
+      ]
+    }
+  ]
+}

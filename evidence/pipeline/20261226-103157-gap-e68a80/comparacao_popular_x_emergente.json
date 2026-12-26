@@ -1,0 +1,437 @@
+{
+  "popular_criterio": "elegível, cobertura >= 80 e mais autores no minuto 95",
+  "tema_popular": "lance_jogo",
+  "tema_emergente": "competicoes_pos_copa",
+  "por_minuto": [
+    {
+      "minuto": 15,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 0,
+          "absoluto": 4,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 lance_jogo — score 25.0. Demanda 100.0 (4 autores), crescimento 0.0 (recente 4 × anterior 0, relativo sem base anterior (divisão por zero evitada), status historico_insuficiente), intenção 0.0 (0/4 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      "emergente": null
+    },
+    {
+      "minuto": 30,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 9,
+        "mencoes": 9,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 6,
+          "anterior": 3,
+          "absoluto": 3,
+          "relativo": 1.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 lance_jogo — score 25.0. Demanda 100.0 (9 autores), crescimento 0.0 (recente 6 × anterior 3, relativo +100%, status historico_insuficiente), intenção 0.0 (0/9 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": null,
+        "elegivel": false,
+        "score": 55.5,
+        "fatores": {
+          "demanda": 22.2,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 5.5,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 2,
+        "mencoes": 2,
+        "acionaveis": 2,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 0,
+          "absoluto": 2,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (1 < 3)",
+          "autoras(es) distintas(os) insuficientes (2 < 3)"
+        ],
+        "explicacao": "competicoes_pos_copa: fora do ranking — evidências distintas insuficientes (1 < 3); autoras(es) distintas(os) insuficientes (2 < 3)."
+      }
+    },
+    {
+      "minuto": 45,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 12,
+        "mencoes": 12,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 6,
+          "absoluto": -2,
+          "relativo": -0.333,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 lance_jogo — score 25.0. Demanda 100.0 (12 autores), crescimento 0.0 (recente 4 × anterior 6, relativo -33%, status ok), intenção 0.0 (0/12 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": null,
+        "elegivel": false,
+        "score": 85.4,
+        "fatores": {
+          "demanda": 41.7,
+          "crescimento": 100.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 10.4,
+          "crescimento": 25.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 5,
+        "mencoes": 5,
+        "acionaveis": 5,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 0,
+          "absoluto": 5,
+          "relativo": null,
+          "status": "novo_interesse"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "competicoes_pos_copa: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      }
+    },
+    {
+      "minuto": 60,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 15,
+        "mencoes": 16,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 4,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 lance_jogo — score 25.0. Demanda 100.0 (15 autores), crescimento 0.0 (recente 4 × anterior 4, relativo +0%, status ok), intenção 0.0 (0/16 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 66.7,
+        "fatores": {
+          "demanda": 66.7,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 16.7,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 10,
+        "mencoes": 11,
+        "acionaveis": 11,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 5,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 competicoes_pos_copa — score 66.7. Demanda 66.7 (10 autores), crescimento 0.0 (recente 5 × anterior 5, relativo +0%, status ok), intenção 100.0 (11/11 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      }
+    },
+    {
+      "minuto": 75,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 16,
+        "mencoes": 18,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 6,
+          "absoluto": -4,
+          "relativo": -0.667,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 lance_jogo — score 25.0. Demanda 100.0 (16 autores), crescimento 0.0 (recente 2 × anterior 6, relativo -67%, status ok), intenção 0.0 (0/18 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 73.1,
+        "fatores": {
+          "demanda": 81.2,
+          "crescimento": 16.7,
+          "intencao": 92.9,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 20.3,
+          "crescimento": 4.2,
+          "intencao": 18.6,
+          "lacuna": 30.0
+        },
+        "autores": 13,
+        "mencoes": 14,
+        "acionaveis": 13,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 4,
+          "absoluto": 1,
+          "relativo": 0.25,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 competicoes_pos_copa — score 73.1. Demanda 81.2 (13 autores), crescimento 16.7 (recente 5 × anterior 4, relativo +25%, status ok), intenção 92.9 (13/14 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      }
+    },
+    {
+      "minuto": 90,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 7,
+        "elegivel": true,
+        "score": 19.6,
+        "fatores": {
+          "demanda": 78.3,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 19.6,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 18,
+        "mencoes": 20,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 5,
+          "absoluto": -2,
+          "relativo": -0.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#7 lance_jogo — score 19.6. Demanda 78.3 (18 autores), crescimento 0.0 (recente 3 × anterior 5, relativo -40%, status ok), intenção 0.0 (0/20 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (19.6 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 98.4,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 100.0,
+          "intencao": 92.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 25.0,
+          "intencao": 18.4,
+          "lacuna": 30.0
+        },
+        "autores": 23,
+        "mencoes": 25,
+        "acionaveis": 23,
+        "crescimento": {
+          "recente": 12,
+          "anterior": 5,
+          "absoluto": 7,
+          "relativo": 1.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 competicoes_pos_copa — score 98.4. Demanda 100.0 (23 autores), crescimento 100.0 (recente 12 × anterior 5, relativo +140%, status ok), intenção 92.0 (23/25 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      }
+    },
+    {
+      "minuto": 95,
+      "popular": {
+        "tema": "lance_jogo",
+        "posicao": 7,
+        "elegivel": true,
+        "score": 18.8,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 18,
+        "mencoes": 20,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 2,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#7 lance_jogo — score 18.8. Demanda 75.0 (18 autores), crescimento 0.0 (recente 2 × anterior 2, relativo +0%, status ok), intenção 0.0 (0/20 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (18.8 pontos)."
+      },
+      "emergente": {
+        "tema": "competicoes_pos_copa",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 98.5,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 100.0,
+          "intencao": 92.6,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 25.0,
+          "intencao": 18.5,
+          "lacuna": 30.0
+        },
+        "autores": 24,
+        "mencoes": 27,
+        "acionaveis": 25,
+        "crescimento": {
+          "recente": 12,
+          "anterior": 5,
+          "absoluto": 7,
+          "relativo": 1.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 competicoes_pos_copa — score 98.5. Demanda 100.0 (24 autores), crescimento 100.0 (recente 12 × anterior 5, relativo +140%, status ok), intenção 92.6 (25/27 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      }
+    }
+  ]
+}

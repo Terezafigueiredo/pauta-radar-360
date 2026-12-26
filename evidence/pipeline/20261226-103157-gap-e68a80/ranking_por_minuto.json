@@ -1,0 +1,1832 @@
+{
+  "15": {
+    "gap_run_id": "20261226-103156-gap-8063bd",
+    "ranking_elegiveis": [
+      "atleta_perfil",
+      "lance_jogo",
+      "tatica_escalacao"
+    ],
+    "temas": [
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": null,
+        "elegivel": false,
+        "score": 68.8,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 0,
+          "absoluto": 3,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "produtos_patrocinio: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 62.8,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 0,
+          "absoluto": 3,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 atleta_perfil — score 62.8. Demanda 75.0 (3 autores), crescimento 0.0 (recente 3 × anterior 0, relativo sem base anterior (divisão por zero evitada), status historico_insuficiente), intenção 100.0 (3/3 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": null,
+        "elegivel": false,
+        "score": 44.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 1,
+        "mencoes": 1,
+        "acionaveis": 1,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 0,
+          "absoluto": 1,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (1 < 3)",
+          "autoras(es) distintas(os) insuficientes (1 < 3)"
+        ],
+        "explicacao": "historia_modalidade: fora do ranking — evidências distintas insuficientes (1 < 3); autoras(es) distintas(os) insuficientes (1 < 3)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": null,
+        "elegivel": false,
+        "score": 32.1,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 66.7,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 13.3,
+          "lacuna": 0.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 2,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 0,
+          "absoluto": 3,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "arbitragem_regras: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 30.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 1,
+        "mencoes": 1,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 0,
+          "absoluto": 1,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (1 < 3)",
+          "autoras(es) distintas(os) insuficientes (1 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (1 < 3); autoras(es) distintas(os) insuficientes (1 < 3)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 0,
+          "absoluto": 4,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 lance_jogo — score 25.0. Demanda 100.0 (4 autores), crescimento 0.0 (recente 4 × anterior 0, relativo sem base anterior (divisão por zero evitada), status historico_insuficiente), intenção 0.0 (0/4 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 18.8,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 0,
+          "absoluto": 3,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 tatica_escalacao — score 18.8. Demanda 75.0 (3 autores), crescimento 0.0 (recente 3 × anterior 0, relativo sem base anterior (divisão por zero evitada), status historico_insuficiente), intenção 0.0 (0/3 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: demanda (18.8 pontos)."
+      }
+    ]
+  },
+  "30": {
+    "gap_run_id": "20261226-103156-gap-7d9d4d",
+    "ranking_elegiveis": [
+      "produtos_patrocinio",
+      "atleta_perfil",
+      "arbitragem_regras",
+      "lance_jogo",
+      "tatica_escalacao"
+    ],
+    "temas": [
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 61.1,
+        "fatores": {
+          "demanda": 44.4,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 11.1,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 4,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 3,
+          "absoluto": -2,
+          "relativo": -0.667,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 produtos_patrocinio — score 61.1. Demanda 44.4 (4 autores), crescimento 0.0 (recente 1 × anterior 3, relativo -67%, status historico_insuficiente), intenção 100.0 (4/4 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": null,
+        "elegivel": false,
+        "score": 55.5,
+        "fatores": {
+          "demanda": 22.2,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 5.5,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 2,
+        "mencoes": 2,
+        "acionaveis": 2,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 0,
+          "absoluto": 2,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (1 < 3)",
+          "autoras(es) distintas(os) insuficientes (2 < 3)"
+        ],
+        "explicacao": "competicoes_pos_copa: fora do ranking — evidências distintas insuficientes (1 < 3); autoras(es) distintas(os) insuficientes (2 < 3)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 55.1,
+        "fatores": {
+          "demanda": 44.4,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 11.1,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 4,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 2,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 atleta_perfil — score 55.1. Demanda 44.4 (4 autores), crescimento 0.0 (recente 2 × anterior 2, relativo +0%, status historico_insuficiente), intenção 100.0 (4/4 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": null,
+        "elegivel": false,
+        "score": 43.5,
+        "fatores": {
+          "demanda": 22.2,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 5.5,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 2,
+        "mencoes": 2,
+        "acionaveis": 2,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (1 < 3)",
+          "autoras(es) distintas(os) insuficientes (2 < 3)"
+        ],
+        "explicacao": "historia_modalidade: fora do ranking — evidências distintas insuficientes (1 < 3); autoras(es) distintas(os) insuficientes (2 < 3)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 29.6,
+        "fatores": {
+          "demanda": 22.2,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 5.5,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 2,
+        "mencoes": 2,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 0,
+          "absoluto": 2,
+          "relativo": null,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)",
+          "autoras(es) distintas(os) insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3); autoras(es) distintas(os) insuficientes (2 < 3)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 25.2,
+        "fatores": {
+          "demanda": 77.8,
+          "crescimento": 0.0,
+          "intencao": 28.6,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 19.4,
+          "crescimento": 0.0,
+          "intencao": 5.7,
+          "lacuna": 0.0
+        },
+        "autores": 7,
+        "mencoes": 7,
+        "acionaveis": 2,
+        "crescimento": {
+          "recente": 6,
+          "anterior": 1,
+          "absoluto": 5,
+          "relativo": 5.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 arbitragem_regras — score 25.2. Demanda 77.8 (7 autores), crescimento 0.0 (recente 6 × anterior 1, relativo +500%, status historico_insuficiente), intenção 28.6 (2/7 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: demanda (19.4 pontos)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 9,
+        "mencoes": 9,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 6,
+          "anterior": 3,
+          "absoluto": 3,
+          "relativo": 1.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 lance_jogo — score 25.0. Demanda 100.0 (9 autores), crescimento 0.0 (recente 6 × anterior 3, relativo +100%, status historico_insuficiente), intenção 0.0 (0/9 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 13.9,
+        "fatores": {
+          "demanda": 55.6,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 13.9,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 5,
+        "mencoes": 6,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 2,
+          "absoluto": 2,
+          "relativo": 1.0,
+          "status": "historico_insuficiente"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 tatica_escalacao — score 13.9. Demanda 55.6 (5 autores), crescimento 0.0 (recente 4 × anterior 2, relativo +100%, status historico_insuficiente), intenção 0.0 (0/6 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: demanda (13.9 pontos)."
+      }
+    ]
+  },
+  "45": {
+    "gap_run_id": "20261226-103157-gap-04c428",
+    "ranking_elegiveis": [
+      "produtos_patrocinio",
+      "atleta_perfil",
+      "lance_jogo",
+      "arbitragem_regras",
+      "tatica_escalacao"
+    ],
+    "temas": [
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": null,
+        "elegivel": false,
+        "score": 85.4,
+        "fatores": {
+          "demanda": 41.7,
+          "crescimento": 100.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 10.4,
+          "crescimento": 25.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 5,
+        "mencoes": 5,
+        "acionaveis": 5,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 0,
+          "absoluto": 5,
+          "relativo": null,
+          "status": "novo_interesse"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "competicoes_pos_copa: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": null,
+        "elegivel": false,
+        "score": 69.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 100.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 25.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 0,
+          "absoluto": 2,
+          "relativo": null,
+          "status": "novo_interesse"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "historia_modalidade: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 68.8,
+        "fatores": {
+          "demanda": 41.7,
+          "crescimento": 33.3,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 10.4,
+          "crescimento": 8.3,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 5,
+        "mencoes": 5,
+        "acionaveis": 5,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 produtos_patrocinio — score 68.8. Demanda 41.7 (5 autores), crescimento 33.3 (recente 2 × anterior 1, relativo +100%, status ok), intenção 100.0 (5/5 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 58.6,
+        "fatores": {
+          "demanda": 58.3,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 14.6,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 7,
+        "mencoes": 7,
+        "acionaveis": 7,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 4,
+          "absoluto": -1,
+          "relativo": -0.25,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 atleta_perfil — score 58.6. Demanda 58.3 (7 autores), crescimento 0.0 (recente 3 × anterior 4, relativo -25%, status ok), intenção 100.0 (7/7 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 28.2,
+        "fatores": {
+          "demanda": 16.7,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 4.2,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 2,
+        "mencoes": 2,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)",
+          "autoras(es) distintas(os) insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3); autoras(es) distintas(os) insuficientes (2 < 3)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 12,
+        "mencoes": 12,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 6,
+          "absoluto": -2,
+          "relativo": -0.333,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 lance_jogo — score 25.0. Demanda 100.0 (12 autores), crescimento 0.0 (recente 4 × anterior 6, relativo -33%, status ok), intenção 0.0 (0/12 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 24.2,
+        "fatores": {
+          "demanda": 66.7,
+          "crescimento": 0.0,
+          "intencao": 37.5,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 16.7,
+          "crescimento": 0.0,
+          "intencao": 7.5,
+          "lacuna": 0.0
+        },
+        "autores": 8,
+        "mencoes": 8,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 7,
+          "absoluto": -6,
+          "relativo": -0.857,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 arbitragem_regras — score 24.2. Demanda 66.7 (8 autores), crescimento 0.0 (recente 1 × anterior 7, relativo -86%, status volume_insuficiente), intenção 37.5 (3/8 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: demanda (16.7 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 14.6,
+        "fatores": {
+          "demanda": 58.3,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 14.6,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 7,
+        "mencoes": 8,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 4,
+          "absoluto": -1,
+          "relativo": -0.25,
+          "status": "ok"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 tatica_escalacao — score 14.6. Demanda 58.3 (7 autores), crescimento 0.0 (recente 3 × anterior 4, relativo -25%, status ok), intenção 0.0 (0/8 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: demanda (14.6 pontos)."
+      }
+    ]
+  },
+  "60": {
+    "gap_run_id": "20261226-103157-gap-102e4a",
+    "ranking_elegiveis": [
+      "produtos_patrocinio",
+      "competicoes_pos_copa",
+      "atleta_perfil",
+      "lance_jogo",
+      "arbitragem_regras",
+      "tatica_escalacao"
+    ],
+    "temas": [
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 76.7,
+        "fatores": {
+          "demanda": 40.0,
+          "crescimento": 66.7,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 10.0,
+          "crescimento": 16.7,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 6,
+        "mencoes": 7,
+        "acionaveis": 7,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 1,
+          "absoluto": 2,
+          "relativo": 2.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 produtos_patrocinio — score 76.7. Demanda 40.0 (6 autores), crescimento 66.7 (recente 3 × anterior 1, relativo +200%, status ok), intenção 100.0 (7/7 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 66.7,
+        "fatores": {
+          "demanda": 66.7,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 16.7,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 10,
+        "mencoes": 11,
+        "acionaveis": 11,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 5,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 competicoes_pos_copa — score 66.7. Demanda 66.7 (10 autores), crescimento 0.0 (recente 5 × anterior 5, relativo +0%, status ok), intenção 100.0 (11/11 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 65.2,
+        "fatores": {
+          "demanda": 60.0,
+          "crescimento": 25.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 15.0,
+          "crescimento": 6.2,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 9,
+        "mencoes": 9,
+        "acionaveis": 9,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 2,
+          "absoluto": 1,
+          "relativo": 0.5,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 atleta_perfil — score 65.2. Demanda 60.0 (9 autores), crescimento 25.0 (recente 3 × anterior 2, relativo +50%, status ok), intenção 100.0 (9/9 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": null,
+        "elegivel": false,
+        "score": 43.0,
+        "fatores": {
+          "demanda": 20.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 5.0,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 0,
+          "anterior": 2,
+          "absoluto": -2,
+          "relativo": -1.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "historia_modalidade: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 29.0,
+        "fatores": {
+          "demanda": 20.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 5.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 3,
+        "mencoes": 3,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 15,
+        "mencoes": 16,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 4,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 lance_jogo — score 25.0. Demanda 100.0 (15 autores), crescimento 0.0 (recente 4 × anterior 4, relativo +0%, status ok), intenção 0.0 (0/16 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 21.7,
+        "fatores": {
+          "demanda": 60.0,
+          "crescimento": 0.0,
+          "intencao": 33.3,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 15.0,
+          "crescimento": 0.0,
+          "intencao": 6.7,
+          "lacuna": 0.0
+        },
+        "autores": 9,
+        "mencoes": 9,
+        "acionaveis": 3,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 3,
+          "absoluto": -2,
+          "relativo": -0.667,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 arbitragem_regras — score 21.7. Demanda 60.0 (9 autores), crescimento 0.0 (recente 1 × anterior 3, relativo -67%, status volume_insuficiente), intenção 33.3 (3/9 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: demanda (15.0 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 6,
+        "elegivel": true,
+        "score": 11.7,
+        "fatores": {
+          "demanda": 46.7,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 11.7,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 7,
+        "mencoes": 8,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 3,
+          "absoluto": -2,
+          "relativo": -0.667,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#6 tatica_escalacao — score 11.7. Demanda 46.7 (7 autores), crescimento 0.0 (recente 1 × anterior 3, relativo -67%, status volume_insuficiente), intenção 0.0 (0/8 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: demanda (11.7 pontos)."
+      }
+    ]
+  },
+  "75": {
+    "gap_run_id": "20261226-103157-gap-8dbfa6",
+    "ranking_elegiveis": [
+      "atleta_perfil",
+      "competicoes_pos_copa",
+      "produtos_patrocinio",
+      "historia_modalidade",
+      "lance_jogo",
+      "arbitragem_regras",
+      "tatica_escalacao"
+    ],
+    "temas": [
+      {
+        "tema": "atleta_perfil",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 76.3,
+        "fatores": {
+          "demanda": 62.5,
+          "crescimento": 66.7,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 15.6,
+          "crescimento": 16.7,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 10,
+        "mencoes": 10,
+        "acionaveis": 10,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 1,
+          "absoluto": 2,
+          "relativo": 2.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 atleta_perfil — score 76.3. Demanda 62.5 (10 autores), crescimento 66.7 (recente 3 × anterior 1, relativo +200%, status ok), intenção 100.0 (10/10 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 73.1,
+        "fatores": {
+          "demanda": 81.2,
+          "crescimento": 16.7,
+          "intencao": 92.9,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 20.3,
+          "crescimento": 4.2,
+          "intencao": 18.6,
+          "lacuna": 30.0
+        },
+        "autores": 13,
+        "mencoes": 14,
+        "acionaveis": 13,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 4,
+          "absoluto": 1,
+          "relativo": 0.25,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 competicoes_pos_copa — score 73.1. Demanda 81.2 (13 autores), crescimento 16.7 (recente 5 × anterior 4, relativo +25%, status ok), intenção 92.9 (13/14 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 59.4,
+        "fatores": {
+          "demanda": 37.5,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 9.4,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 6,
+        "mencoes": 7,
+        "acionaveis": 7,
+        "crescimento": {
+          "recente": 0,
+          "anterior": 3,
+          "absoluto": -3,
+          "relativo": -1.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 produtos_patrocinio — score 59.4. Demanda 37.5 (6 autores), crescimento 0.0 (recente 0 × anterior 3, relativo -100%, status volume_insuficiente), intenção 100.0 (7/7 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 44.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 4,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 historia_modalidade — score 44.2. Demanda 25.0 (4 autores), crescimento 0.0 (recente 1 × anterior 1, relativo +0%, status volume_insuficiente), intenção 100.0 (4/4 acionáveis), cobertura 40.0 (2 itens no catálogo fictício). Maior contribuição: intencao (20.0 pontos)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 30.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 4,
+        "mencoes": 4,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 25.0,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 16,
+        "mencoes": 18,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 6,
+          "absoluto": -4,
+          "relativo": -0.667,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 lance_jogo — score 25.0. Demanda 100.0 (16 autores), crescimento 0.0 (recente 2 × anterior 6, relativo -67%, status ok), intenção 0.0 (0/18 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (25.0 pontos)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 6,
+        "elegivel": true,
+        "score": 24.5,
+        "fatores": {
+          "demanda": 68.8,
+          "crescimento": 0.0,
+          "intencao": 36.4,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 17.2,
+          "crescimento": 0.0,
+          "intencao": 7.3,
+          "lacuna": 0.0
+        },
+        "autores": 11,
+        "mencoes": 11,
+        "acionaveis": 4,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 2,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#6 arbitragem_regras — score 24.5. Demanda 68.8 (11 autores), crescimento 0.0 (recente 2 × anterior 2, relativo +0%, status ok), intenção 36.4 (4/11 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: demanda (17.2 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 7,
+        "elegivel": true,
+        "score": 12.5,
+        "fatores": {
+          "demanda": 50.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 12.5,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 8,
+        "mencoes": 9,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 1,
+          "anterior": 1,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#7 tatica_escalacao — score 12.5. Demanda 50.0 (8 autores), crescimento 0.0 (recente 1 × anterior 1, relativo +0%, status volume_insuficiente), intenção 0.0 (0/9 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: demanda (12.5 pontos)."
+      }
+    ]
+  },
+  "90": {
+    "gap_run_id": "20261226-103157-gap-05544e",
+    "ranking_elegiveis": [
+      "competicoes_pos_copa",
+      "historia_modalidade",
+      "atleta_perfil",
+      "produtos_patrocinio",
+      "arbitragem_regras",
+      "tatica_escalacao",
+      "lance_jogo"
+    ],
+    "temas": [
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 98.4,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 100.0,
+          "intencao": 92.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 25.0,
+          "intencao": 18.4,
+          "lacuna": 30.0
+        },
+        "autores": 23,
+        "mencoes": 25,
+        "acionaveis": 23,
+        "crescimento": {
+          "recente": 12,
+          "anterior": 5,
+          "absoluto": 7,
+          "relativo": 1.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 competicoes_pos_copa — score 98.4. Demanda 100.0 (23 autores), crescimento 100.0 (recente 12 × anterior 5, relativo +140%, status ok), intenção 92.0 (23/25 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 69.5,
+        "fatores": {
+          "demanda": 26.1,
+          "crescimento": 100.0,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 6.5,
+          "crescimento": 25.0,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 6,
+        "mencoes": 6,
+        "acionaveis": 6,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 0,
+          "absoluto": 3,
+          "relativo": null,
+          "status": "novo_interesse"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 historia_modalidade — score 69.5. Demanda 26.1 (6 autores), crescimento 100.0 (recente 3 × anterior 0, relativo sem base anterior (divisão por zero evitada), status novo_interesse), intenção 100.0 (6/6 acionáveis), cobertura 40.0 (2 itens no catálogo fictício). Maior contribuição: crescimento (25.0 pontos)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 58.1,
+        "fatores": {
+          "demanda": 56.5,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 14.1,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 13,
+        "mencoes": 13,
+        "acionaveis": 13,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 3,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 atleta_perfil — score 58.1. Demanda 56.5 (13 autores), crescimento 0.0 (recente 3 × anterior 3, relativo +0%, status ok), intenção 100.0 (13/13 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 56.5,
+        "fatores": {
+          "demanda": 26.1,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 6.5,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 6,
+        "mencoes": 7,
+        "acionaveis": 7,
+        "crescimento": {
+          "recente": 0,
+          "anterior": 0,
+          "absoluto": 0,
+          "relativo": null,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 produtos_patrocinio — score 56.5. Demanda 26.1 (6 autores), crescimento 0.0 (recente 0 × anterior 0, relativo sem base anterior (divisão por zero evitada), status volume_insuficiente), intenção 100.0 (7/7 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 46.9,
+        "fatores": {
+          "demanda": 60.9,
+          "crescimento": 100.0,
+          "intencao": 33.3,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 15.2,
+          "crescimento": 25.0,
+          "intencao": 6.7,
+          "lacuna": 0.0
+        },
+        "autores": 14,
+        "mencoes": 15,
+        "acionaveis": 5,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 1,
+          "absoluto": 4,
+          "relativo": 4.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 arbitragem_regras — score 46.9. Demanda 60.9 (14 autores), crescimento 100.0 (recente 5 × anterior 1, relativo +400%, status ok), intenção 33.3 (5/15 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: crescimento (25.0 pontos)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 37.8,
+        "fatores": {
+          "demanda": 21.7,
+          "crescimento": 33.3,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 5.4,
+          "crescimento": 8.3,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 5,
+        "mencoes": 6,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 6,
+        "elegivel": true,
+        "score": 37.0,
+        "fatores": {
+          "demanda": 47.8,
+          "crescimento": 100.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 11.9,
+          "crescimento": 25.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 11,
+        "mencoes": 13,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 1,
+          "absoluto": 3,
+          "relativo": 3.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#6 tatica_escalacao — score 37.0. Demanda 47.8 (11 autores), crescimento 100.0 (recente 4 × anterior 1, relativo +300%, status ok), intenção 0.0 (0/13 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: crescimento (25.0 pontos)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 7,
+        "elegivel": true,
+        "score": 19.6,
+        "fatores": {
+          "demanda": 78.3,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 19.6,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 18,
+        "mencoes": 20,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 5,
+          "absoluto": -2,
+          "relativo": -0.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#7 lance_jogo — score 19.6. Demanda 78.3 (18 autores), crescimento 0.0 (recente 3 × anterior 5, relativo -40%, status ok), intenção 0.0 (0/20 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (19.6 pontos)."
+      }
+    ]
+  },
+  "95": {
+    "gap_run_id": "20261226-103157-gap-e68a80",
+    "ranking_elegiveis": [
+      "competicoes_pos_copa",
+      "atleta_perfil",
+      "produtos_patrocinio",
+      "historia_modalidade",
+      "tatica_escalacao",
+      "arbitragem_regras",
+      "lance_jogo"
+    ],
+    "temas": [
+      {
+        "tema": "competicoes_pos_copa",
+        "posicao": 1,
+        "elegivel": true,
+        "score": 98.5,
+        "fatores": {
+          "demanda": 100.0,
+          "crescimento": 100.0,
+          "intencao": 92.6,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 25.0,
+          "crescimento": 25.0,
+          "intencao": 18.5,
+          "lacuna": 30.0
+        },
+        "autores": 24,
+        "mencoes": 27,
+        "acionaveis": 25,
+        "crescimento": {
+          "recente": 12,
+          "anterior": 5,
+          "absoluto": 7,
+          "relativo": 1.4,
+          "status": "ok"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#1 competicoes_pos_copa — score 98.5. Demanda 100.0 (24 autores), crescimento 100.0 (recente 12 × anterior 5, relativo +140%, status ok), intenção 92.6 (25/27 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "atleta_perfil",
+        "posicao": 2,
+        "elegivel": true,
+        "score": 57.5,
+        "fatores": {
+          "demanda": 54.2,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 13.6,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 24.0
+        },
+        "autores": 13,
+        "mencoes": 13,
+        "acionaveis": 13,
+        "crescimento": {
+          "recente": 3,
+          "anterior": 3,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#2 atleta_perfil — score 57.5. Demanda 54.2 (13 autores), crescimento 0.0 (recente 3 × anterior 3, relativo +0%, status ok), intenção 100.0 (13/13 acionáveis), cobertura 20.0 (1 itens no catálogo fictício). Maior contribuição: lacuna (24.0 pontos)."
+      },
+      {
+        "tema": "produtos_patrocinio",
+        "posicao": 3,
+        "elegivel": true,
+        "score": 56.2,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 0.0,
+          "intencao": 100.0,
+          "cobertura": 0.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 0.0,
+          "intencao": 20.0,
+          "lacuna": 30.0
+        },
+        "autores": 6,
+        "mencoes": 7,
+        "acionaveis": 7,
+        "crescimento": {
+          "recente": 0,
+          "anterior": 0,
+          "absoluto": 0,
+          "relativo": null,
+          "status": "volume_insuficiente"
+        },
+        "itens_catalogo": 0,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#3 produtos_patrocinio — score 56.2. Demanda 25.0 (6 autores), crescimento 0.0 (recente 0 × anterior 0, relativo sem base anterior (divisão por zero evitada), status volume_insuficiente), intenção 100.0 (7/7 acionáveis), cobertura 0.0 (0 itens no catálogo fictício). Maior contribuição: lacuna (30.0 pontos)."
+      },
+      {
+        "tema": "historia_modalidade",
+        "posicao": 4,
+        "elegivel": true,
+        "score": 52.6,
+        "fatores": {
+          "demanda": 25.0,
+          "crescimento": 33.3,
+          "intencao": 100.0,
+          "cobertura": 40.0
+        },
+        "contribuicoes": {
+          "demanda": 6.2,
+          "crescimento": 8.3,
+          "intencao": 20.0,
+          "lacuna": 18.0
+        },
+        "autores": 6,
+        "mencoes": 6,
+        "acionaveis": 6,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 2,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#4 historia_modalidade — score 52.6. Demanda 25.0 (6 autores), crescimento 33.3 (recente 2 × anterior 1, relativo +100%, status ok), intenção 100.0 (6/6 acionáveis), cobertura 40.0 (2 itens no catálogo fictício). Maior contribuição: intencao (20.0 pontos)."
+      },
+      {
+        "tema": "tatica_escalacao",
+        "posicao": 5,
+        "elegivel": true,
+        "score": 37.5,
+        "fatores": {
+          "demanda": 50.0,
+          "crescimento": 100.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 12.5,
+          "crescimento": 25.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 12,
+        "mencoes": 14,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 5,
+          "anterior": 1,
+          "absoluto": 4,
+          "relativo": 4.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 10,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#5 tatica_escalacao — score 37.5. Demanda 50.0 (12 autores), crescimento 100.0 (recente 5 × anterior 1, relativo +400%, status ok), intenção 0.0 (0/14 acionáveis), cobertura 100.0 (10 itens no catálogo fictício). Maior contribuição: crescimento (25.0 pontos)."
+      },
+      {
+        "tema": "transmissao",
+        "posicao": null,
+        "elegivel": false,
+        "score": 37.5,
+        "fatores": {
+          "demanda": 20.8,
+          "crescimento": 33.3,
+          "intencao": 0.0,
+          "cobertura": 20.0
+        },
+        "contribuicoes": {
+          "demanda": 5.2,
+          "crescimento": 8.3,
+          "intencao": 0.0,
+          "lacuna": 24.0
+        },
+        "autores": 5,
+        "mencoes": 6,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 1,
+          "absoluto": 1,
+          "relativo": 1.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 1,
+        "motivos_inelegibilidade": [
+          "evidências distintas insuficientes (2 < 3)"
+        ],
+        "explicacao": "transmissao: fora do ranking — evidências distintas insuficientes (2 < 3)."
+      },
+      {
+        "tema": "arbitragem_regras",
+        "posicao": 6,
+        "elegivel": true,
+        "score": 34.4,
+        "fatores": {
+          "demanda": 62.5,
+          "crescimento": 50.0,
+          "intencao": 31.2,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 15.6,
+          "crescimento": 12.5,
+          "intencao": 6.2,
+          "lacuna": 0.0
+        },
+        "autores": 15,
+        "mencoes": 16,
+        "acionaveis": 5,
+        "crescimento": {
+          "recente": 4,
+          "anterior": 2,
+          "absoluto": 2,
+          "relativo": 1.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 6,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#6 arbitragem_regras — score 34.4. Demanda 62.5 (15 autores), crescimento 50.0 (recente 4 × anterior 2, relativo +100%, status ok), intenção 31.2 (5/16 acionáveis), cobertura 100.0 (6 itens no catálogo fictício). Maior contribuição: demanda (15.6 pontos)."
+      },
+      {
+        "tema": "lance_jogo",
+        "posicao": 7,
+        "elegivel": true,
+        "score": 18.8,
+        "fatores": {
+          "demanda": 75.0,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "cobertura": 100.0
+        },
+        "contribuicoes": {
+          "demanda": 18.8,
+          "crescimento": 0.0,
+          "intencao": 0.0,
+          "lacuna": 0.0
+        },
+        "autores": 18,
+        "mencoes": 20,
+        "acionaveis": 0,
+        "crescimento": {
+          "recente": 2,
+          "anterior": 2,
+          "absoluto": 0,
+          "relativo": 0.0,
+          "status": "ok"
+        },
+        "itens_catalogo": 14,
+        "motivos_inelegibilidade": [],
+        "explicacao": "#7 lance_jogo — score 18.8. Demanda 75.0 (18 autores), crescimento 0.0 (recente 2 × anterior 2, relativo +0%, status ok), intenção 0.0 (0/20 acionáveis), cobertura 100.0 (14 itens no catálogo fictício). Maior contribuição: demanda (18.8 pontos)."
+      }
+    ]
+  }
+}
